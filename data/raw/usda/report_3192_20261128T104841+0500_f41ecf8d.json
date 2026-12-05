@@ -1,0 +1,11 @@
+{
+    "report_id": "3192",
+    "report_name": "Illinois Grain Bids",
+    "source_url": "https://www.ams.usda.gov/mnreports/ams_3192.pdf",
+    "retrieved_at_tashkent": "2026-11-28T10:48:41.487964+05:00",
+    "sha256": "f41ecf8d4dd041f08a472fcc447e8808a161d1034f62b56c3b411eed7ab86e5f",
+    "filename": "report_3192_20261128T104841+0500_f41ecf8d.pdf",
+    "page_count": 4,
+    "report_date": null,
+    "report_date_status": "requires_manual_verification"
+}

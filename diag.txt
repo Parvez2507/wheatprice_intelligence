@@ -1,0 +1,5374 @@
+.\.venv\Scripts\python.exe scripts/import_historical_reports.py --diagnose --reports 3223 --diagnose-dates 2025-12-23 2025-12-31 2026-01-08 2026-03-03 2026-04-17 2026-06-18 2026-08-31
+
+==============================================================================
+DIAGNOSTIC: report 3223
+==============================================================================
+
+--- 3223 | archive date 2025-12-23 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2025-12-23/1294016/ams_3223_01450.pdf
+PDF bytes: 286712
+Extracted text characters: 3947
+PDF publication date: 2025-12-23
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+December  23,  2025
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 12/23/2025
+CBOT
+Corn
+447.50 (Mar 26)
+455.50 (May 26)
+461.00 (Jul 26)
+454.25 (Sep 26)
+465.00 (Dec 26)
+478.00 (Mar 27)
+484.75 (May 27)
+CBOT
+Soybeans
+1051.50 (Jan 26)
+1063.75 (Mar 26)
+1074.25 (May 26)
+1085.25 (Jul 26)
+1082.75 (Aug 26)
+1069.00 (Sep 26)
+1073.00 (Nov 26)
+CBOT
+Wheat
+517.00 (Mar 26)
+527.25 (May 26)
+538.50 (Jul 26)
+552.00 (Sep 26)
+570.00 (Dec 26)
+585.75 (Mar 27)
+594.25 (May 27)
+CBOT
+White Oats
+293.50 (Mar 26)
+302.00 (May 26)
+307.25 (Jul 26)
+311.25 (Sep 26)
+322.00 (Dec 26)
+325.50 (Mar 27)
+331.50 (May 27)
+KCBT
+Wheat
+528.00 (Mar 26)
+540.00 (May 26)
+552.75 (Jul 26)
+567.75 (Sep 26)
+587.00 (Dec 26)
+602.75 (Mar 27)
+611.25 (May 27)
+MGE
+Wheat
+580.25 (Mar 26)
+590.25 (May 26)
+602.75 (Jul 26)
+618.00 (Sep 26)
+636.50 (Dec 26)
+648.50 (Mar 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary 90.00H to 100.00H
+UNCH
+6.1800-6.2800
+UP 0.0675
+6.2300
+FOB-R
+Current
+Bid
+11.0%
+95.00H to 105.00H
+DN 5.00
+6.2300-6.3300
+UP 0.0175
+6.2800
+FOB-R
+Current
+Bid
+11.2%
+95.00H to 105.00H
+DN 5.00
+6.2300-6.3300
+UP 0.0175
+6.2800
+FOB-R
+Current
+Bid
+11.4%
+95.00H to 105.00H
+DN 5.00
+6.2300-6.3300
+UP 0.0175
+6.2800
+FOB-R
+Current
+Bid
+11.6%
+95.00H to 105.00H
+DN 5.00
+6.2300-6.3300
+UP 0.0175
+6.2800
+FOB-R
+Current
+Bid
+11.8%
+95.00H to 105.00H
+DN 5.00
+6.2300-6.3300
+UP 0.0175
+6.2800
+FOB-R
+Current
+Bid
+12.0%
+103.00H to 113.00H
+UNCH
+6.3100-6.4100
+UP 0.0675
+6.3600
+FOB-R
+Current
+Bid
+12.2%
+103.00H to 113.00H
+UNCH
+6.3100-6.4100
+UP 0.0675
+6.3600
+FOB-R
+Current
+Bid
+12.4%
+108.00H to 118.00H
+UNCH
+6.3600-6.4600
+UP 0.0675
+6.4100
+FOB-R
+Current
+Bid
+12.6%
+108.00H to 118.00H
+UNCH
+6.3600-6.4600
+UP 0.0675
+6.4100
+FOB-R
+Current
+Bid
+12.8%
+108.00H to 118.00H
+UNCH
+6.3600-6.4600
+UP 0.0675
+6.4100
+FOB-R
+Current
+Bid
+13.0%
+110.00H to 120.00H
+UNCH
+6.3800-6.4800
+UP 0.0675
+6.4300
+FOB-R
+Current
+Bid
+13.2%
+110.00H to 120.00H
+UNCH
+6.3800-6.4800
+UP 0.0675
+6.4300
+FOB-R
+Current
+Grain Report for 12/23/2025 - Final
+***This report will next be published Monday. December 29th ***
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+December  23,  2025
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.4%
+120.00H to 130.00H
+UNCH
+6.4800-6.5800
+UP 0.0675
+6.5300
+FOB-R
+Current
+Bid
+13.6%
+120.00H to 130.00H
+UNCH
+6.4800-6.5800
+UP 0.0675
+6.5300
+FOB-R
+Current
+Bid
+13.8%
+127.00H to 137.00H
+DN 8.00
+6.5500-6.6500
+DN 0.0125
+6.6000
+FOB-R
+Current
+Bid
+14.0%
+127.00H to 137.00H
+DN 40.00
+6.5500-6.6500
+DN 0.3325
+6.6000
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3223 | archive date 2025-12-31 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2025-12-31/1295033/ams_3223_01453.pdf
+PDF bytes: 286720
+Extracted text characters: 3936
+PDF publication date: 2025-12-31
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+December  31,  2025
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 12/31/2025
+CBOT
+Corn
+440.25 (Mar 26)
+448.25 (May 26)
+454.50 (Jul 26)
+448.50 (Sep 26)
+460.50 (Dec 26)
+473.50 (Mar 27)
+480.25 (May 27)
+CBOT
+Soybeans
+1030.50 (Jan 26)
+1047.50 (Mar 26)
+1061.00 (May 26)
+1074.25 (Jul 26)
+1072.50 (Aug 26)
+1060.00 (Sep 26)
+1064.50 (Nov 26)
+CBOT
+Wheat
+507.00 (Mar 26)
+518.50 (May 26)
+531.25 (Jul 26)
+545.75 (Sep 26)
+564.75 (Dec 26)
+580.75 (Mar 27)
+589.25 (May 27)
+CBOT
+White Oats
+302.50 (Mar 26)
+310.00 (May 26)
+315.25 (Jul 26)
+319.25 (Sep 26)
+330.00 (Dec 26)
+333.50 (Mar 27)
+339.50 (May 27)
+KCBT
+Wheat
+514.75 (Mar 26)
+528.00 (May 26)
+542.00 (Jul 26)
+557.25 (Sep 26)
+576.75 (Dec 26)
+593.25 (Mar 27)
+601.75 (May 27)
+MGE
+Wheat
+574.00 (Mar 26)
+584.50 (May 26)
+597.75 (Jul 26)
+614.00 (Sep 26)
+633.25 (Dec 26)
+646.00 (Mar 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary
+85.00H to 95.00H
+DN 5.00
+5.9975-6.0975
+DN 0.1225
+6.0475
+FOB-R
+Current
+Bid
+11.0%
+90.00H to 100.00H
+DN 5.00
+6.0475-6.1475
+DN 0.1225
+6.0975
+FOB-R
+Current
+Bid
+11.2%
+90.00H to 100.00H
+DN 5.00
+6.0475-6.1475
+DN 0.1225
+6.0975
+FOB-R
+Current
+Bid
+11.4%
+90.00H to 100.00H
+DN 5.00
+6.0475-6.1475
+DN 0.1225
+6.0975
+FOB-R
+Current
+Bid
+11.6%
+90.00H to 100.00H
+DN 5.00
+6.0475-6.1475
+DN 0.1225
+6.0975
+FOB-R
+Current
+Bid
+11.8%
+95.00H to 105.00H
+UNCH
+6.0975-6.1975
+DN 0.0725
+6.1475
+FOB-R
+Current
+Bid
+12.0%
+103.00H to 113.00H
+UNCH
+6.1775-6.2775
+DN 0.0725
+6.2275
+FOB-R
+Current
+Bid
+12.2%
+103.00H to 113.00H
+UNCH
+6.1775-6.2775
+DN 0.0725
+6.2275
+FOB-R
+Current
+Bid
+12.4%
+108.00H to 118.00H
+UNCH
+6.2275-6.3275
+DN 0.0725
+6.2775
+FOB-R
+Current
+Bid
+12.6%
+108.00H to 118.00H
+UNCH
+6.2275-6.3275
+DN 0.0725
+6.2775
+FOB-R
+Current
+Bid
+12.8%
+108.00H to 118.00H
+UNCH
+6.2275-6.3275
+DN 0.0725
+6.2775
+FOB-R
+Current
+Bid
+13.0%
+110.00H to 120.00H
+UNCH
+6.2475-6.3475
+DN 0.0725
+6.2975
+FOB-R
+Current
+Bid
+13.2%
+110.00H to 120.00H
+UNCH
+6.2475-6.3475
+DN 0.0725
+6.2975
+FOB-R
+Current
+Grain Report for 12/31/2025 - Final
+***This report will not be published on January 1, 2026. ***
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+December  31,  2025
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.4%
+120.00H to 130.00H
+UNCH
+6.3475-6.4475
+DN 0.0725
+6.3975
+FOB-R
+Current
+Bid
+13.6%
+120.00H to 130.00H
+UNCH
+6.3475-6.4475
+DN 0.0725
+6.3975
+FOB-R
+Current
+Bid
+13.8%
+127.00H to 137.00H
+UNCH
+6.4175-6.5175
+DN 0.0725
+6.4675
+FOB-R
+Current
+Bid
+14.0%
+127.00H to 137.00H
+UNCH
+6.4175-6.5175
+DN 0.0725
+6.4675
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3223 | archive date 2026-01-08 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2026-01-08/1296690/ams_3223_01458.pdf
+PDF bytes: 286698
+Extracted text characters: 3927
+PDF publication date: 2026-01-09
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+DATE MISMATCH: PDF=2026-01-09; archive=2026-01-08
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+January  9,  2026
+**Report Correction on 1/09/2026**
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 1/8/2026
+CBOT
+Corn
+446.00 (Mar 26)
+454.00 (May 26)
+460.50 (Jul 26)
+453.75 (Sep 26)
+464.50 (Dec 26)
+477.25 (Mar 27)
+484.25 (May 27)
+CBOT
+Soybeans
+1047.00 (Jan 26)
+1061.25 (Mar 26)
+1073.25 (May 26)
+1086.25 (Jul 26)
+1083.00 (Aug 26)
+1068.50 (Sep 26)
+1073.00 (Nov 26)
+CBOT
+Wheat
+518.00 (Mar 26)
+529.00 (May 26)
+541.00 (Jul 26)
+554.75 (Sep 26)
+573.25 (Dec 26)
+589.25 (Mar 27)
+597.75 (May 27)
+CBOT
+White Oats
+307.00 (Mar 26)
+314.00 (May 26)
+319.25 (Jul 26)
+323.00 (Sep 26)
+331.75 (Dec 26)
+335.25 (Mar 27)
+341.25 (May 27)
+KCBT
+Wheat
+530.25 (Mar 26)
+543.00 (May 26)
+556.50 (Jul 26)
+571.50 (Sep 26)
+591.25 (Dec 26)
+607.50 (Mar 27)
+616.00 (May 27)
+MGE
+Wheat
+571.25 (Mar 26)
+581.50 (May 26)
+593.75 (Jul 26)
+610.50 (Sep 26)
+629.50 (Dec 26)
+642.75 (Mar 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary 90.00H to 100.00H
+UNCH
+6.2025-6.3025
+DN 0.0125
+6.2525
+FOB-R
+Current
+Bid
+11.0%
+90.00H to 100.00H
+UNCH
+6.2025-6.3025
+DN 0.0125
+6.2525
+FOB-R
+Current
+Bid
+11.2%
+95.00H to 105.00H
+UNCH
+6.2525-6.3525
+DN 0.0125
+6.3025
+FOB-R
+Current
+Bid
+11.4%
+95.00H to 105.00H
+UNCH
+6.2525-6.3525
+DN 0.0125
+6.3025
+FOB-R
+Current
+Bid
+11.6%
+95.00H to 105.00H
+UNCH
+6.2525-6.3525
+DN 0.0125
+6.3025
+FOB-R
+Current
+Bid
+11.8%
+100.00H to 110.00H
+UP 5.00
+6.3025-6.4025
+UP 0.0375
+6.3525
+FOB-R
+Current
+Bid
+12.0%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+12.2%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+12.4%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+12.6%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+12.8%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+13.0%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+13.2%
+110.00H to 120.00H
+UNCH
+6.4025-6.5025
+DN 0.0125
+6.4525
+FOB-R
+Current
+Bid
+13.4%
+120.00H to 130.00H
+UNCH
+6.5025-6.6025
+DN 0.0125
+6.5525
+FOB-R
+Current
+Grain Report for 1/8/2026 - Final
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+January  9,  2026
+**Report Correction on 1/09/2026**
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.6%
+120.00H to 130.00H
+UNCH
+6.5025-6.6025
+DN 0.0125
+6.5525
+FOB-R
+Current
+Bid
+13.8%
+127.00H to 137.00H
+UNCH
+6.5725-6.6725
+DN 0.0125
+6.6225
+FOB-R
+Current
+Bid
+14.0%
+127.00H to 137.00H
+UNCH
+6.5725-6.6725
+DN 0.0125
+6.6225
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3223 | archive date 2026-03-03 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2026-03-03/1308125/ams_3223_01493.pdf
+PDF bytes: 286366
+Extracted text characters: 3870
+PDF publication date: 2026-03-03
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+March  3,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 3/3/2026
+CBOT
+Corn
+434.25 (Mar 26)
+446.50 (May 26)
+455.50 (Jul 26)
+457.00 (Sep 26)
+471.25 (Dec 26)
+483.00 (Mar 27)
+489.50 (May 27)
+CBOT
+Soybeans
+1155.75 (Mar 26)
+1170.50 (May 26)
+1183.25 (Jul 26)
+1172.75 (Aug 26)
+1136.25 (Sep 26)
+1131.50 (Nov 26)
+1141.75 (Jan 27)
+CBOT
+Wheat
+572.25 (Mar 26)
+574.00 (May 26)
+583.50 (Jul 26)
+596.00 (Sep 26)
+614.25 (Dec 26)
+629.50 (Mar 27)
+637.25 (May 27)
+CBOT
+White Oats
+314.75 (Mar 26)
+319.25 (May 26)
+325.75 (Jul 26)
+336.00 (Sep 26)
+344.50 (Dec 26)
+348.00 (Mar 27)
+354.00 (May 27)
+KCBT
+Wheat
+570.50 (Mar 26)
+578.25 (May 26)
+591.50 (Jul 26)
+606.50 (Sep 26)
+627.25 (Dec 26)
+643.50 (Mar 27)
+651.50 (May 27)
+MGE
+Wheat
+601.25 (Mar 26)
+613.25 (May 26)
+627.25 (Jul 26)
+644.50 (Sep 26)
+658.25 (Dec 26)
+666.25 (Mar 27)
+672.00 (May 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary
+90.00K to 100.00K
+UNCH
+6.6825-6.7825
+UP 0.0350
+6.7325
+FOB-R
+Current
+Bid
+11.0%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+11.2%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+11.4%
+130.00K to 140.00K
+UNCH
+7.0825-7.1825
+UP 0.0350
+7.1325
+FOB-R
+Current
+Bid
+11.6%
+130.00K to 140.00K
+UNCH
+7.0825-7.1825
+UP 0.0350
+7.1325
+FOB-R
+Current
+Bid
+11.8%
+130.00K to 140.00K
+UNCH
+7.0825-7.1825
+UP 0.0350
+7.1325
+FOB-R
+Current
+Bid
+12.0%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+12.2%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+12.4%
+115.00K to 125.00K
+UNCH
+6.9325-7.0325
+UP 0.0350
+6.9825
+FOB-R
+Current
+Bid
+12.6%
+115.00K to 125.00K
+UNCH
+6.9325-7.0325
+UP 0.0350
+6.9825
+FOB-R
+Current
+Bid
+12.8%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+13.0%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+13.2%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+13.4%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Grain Report for 3/3/2026 - Final
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+March  3,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.6%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+13.8%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Bid
+14.0%
+120.00K to 130.00K
+UNCH
+6.9825-7.0825
+UP 0.0350
+7.0325
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3223 | archive date 2026-04-17 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2026-04-17/1318507/ams_3223_01525.pdf
+PDF bytes: 286404
+Extracted text characters: 3875
+PDF publication date: 2026-04-17
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+April  17,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 4/17/2026
+CBOT
+Corn
+448.75 (May 26)
+457.50 (Jul 26)
+461.25 (Sep 26)
+477.00 (Dec 26)
+491.00 (Mar 27)
+498.50 (May 27)
+502.00 (Jul 27)
+CBOT
+Soybeans
+1167.25 (May 26)
+1183.00 (Jul 26)
+1176.50 (Aug 26)
+1152.25 (Sep 26)
+1156.50 (Nov 26)
+1169.75 (Jan 27)
+1168.50 (Mar 27)
+CBOT
+Wheat
+591.25 (May 26)
+599.25 (Jul 26)
+611.75 (Sep 26)
+630.25 (Dec 26)
+645.75 (Mar 27)
+653.25 (May 27)
+649.75 (Jul 27)
+CBOT
+White Oats
+331.50 (May 26)
+340.25 (Jul 26)
+342.50 (Sep 26)
+343.25 (Dec 26)
+346.75 (Mar 27)
+352.75 (May 27)
+343.25 (Jul 27)
+KCBT
+Wheat
+636.75 (May 26)
+650.00 (Jul 26)
+661.75 (Sep 26)
+676.25 (Dec 26)
+687.75 (Mar 27)
+692.75 (May 27)
+687.00 (Jul 27)
+MGE
+Wheat
+653.25 (May 26)
+670.25 (Jul 26)
+685.50 (Sep 26)
+700.50 (Dec 26)
+711.50 (Mar 27)
+711.00 (May 27)
+706.50 (Jul 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary 100.00K to 110.00K
+UNCH
+7.3675-7.4675
+DN 0.0600
+7.4175
+FOB-R
+Current
+Bid
+11.0%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+11.2%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+11.4%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+11.6%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+11.8%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+12.0%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+12.2%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+12.4%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+12.6%
+105.00K to 115.00K
+UNCH
+7.4175-7.5175
+DN 0.0600
+7.4675
+FOB-R
+Current
+Bid
+12.8%
+106.00K to 116.00K
+UNCH
+7.4275-7.5275
+DN 0.0600
+7.4775
+FOB-R
+Current
+Bid
+13.0%
+110.00K to 120.00K
+UNCH
+7.4675-7.5675
+DN 0.0600
+7.5175
+FOB-R
+Current
+Bid
+13.2%
+120.00K to 130.00K
+UNCH
+7.5675-7.6675
+DN 0.0600
+7.6175
+FOB-R
+Current
+Bid
+13.4%
+120.00K to 130.00K
+UNCH
+7.5675-7.6675
+DN 0.0600
+7.6175
+FOB-R
+Current
+Grain Report for 4/17/2026 - Final
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+April  17,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.6%
+120.00K to 130.00K
+UNCH
+7.5675-7.6675
+DN 0.0600
+7.6175
+FOB-R
+Current
+Bid
+13.8%
+120.00K to 130.00K
+UNCH
+7.5675-7.6675
+DN 0.0600
+7.6175
+FOB-R
+Current
+Bid
+14.0%
+131.00K to 141.00K
+UNCH
+7.6775-7.7775
+DN 0.0600
+7.7275
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3223 | archive date 2026-06-18 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2026-06-18/1332448/ams_3223_01568.pdf
+PDF bytes: 286748
+Extracted text characters: 3967
+PDF publication date: 2026-06-18
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+June  18,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 6/18/2026
+CBOT
+Corn
+417.50 (Jul 26)
+425.25 (Sep 26)
+444.00 (Dec 26)
+457.75 (Mar 27)
+466.50 (May 27)
+473.00 (Jul 27)
+466.00 (Sep 27)
+CBOT
+Soybeans
+1122.75 (Jul 26)
+1128.25 (Aug 26)
+1128.50 (Sep 26)
+1142.75 (Nov 26)
+1156.50 (Jan 27)
+1163.25 (Mar 27)
+1170.75 (May 27)
+CBOT
+Wheat
+605.75 (Jul 26)
+614.00 (Sep 26)
+630.25 (Dec 26)
+644.25 (Mar 27)
+652.75 (May 27)
+658.00 (Jul 27)
+668.50 (Sep 27)
+CBOT
+White Oats
+313.25 (Jul 26)
+329.50 (Sep 26)
+338.75 (Dec 26)
+350.00 (Mar 27)
+356.00 (May 27)
+347.25 (Jul 27)
+341.50 (Sep 27)
+KCBT
+Wheat
+644.00 (Jul 26)
+651.25 (Sep 26)
+665.75 (Dec 26)
+678.00 (Mar 27)
+686.00 (May 27)
+689.25 (Jul 27)
+698.00 (Sep 27)
+MGE
+Wheat
+623.00 (Jul 26)
+647.75 (Sep 26)
+670.50 (Dec 26)
+689.25 (Mar 27)
+698.50 (May 27)
+706.00 (Jul 27)
+704.50 (Sep 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary 117.00N to 127.00N
+UNCH
+7.6100-7.7100
+DN 0.0850
+7.6600
+FOB-R
+Current
+Bid
+11.0%
+124.00N to 134.00N
+UNCH
+7.6800-7.7800
+DN 0.0850
+7.7300
+FOB-R
+Current
+Bid
+11.2%
+124.00N to 134.00N
+UNCH
+7.6800-7.7800
+DN 0.0850
+7.7300
+FOB-R
+Current
+Bid
+11.4%
+130.00N to 140.00N
+UNCH
+7.7400-7.8400
+DN 0.0850
+7.7900
+FOB-R
+Current
+Bid
+11.6%
+130.00N to 140.00N
+UNCH
+7.7400-7.8400
+DN 0.0850
+7.7900
+FOB-R
+Current
+Bid
+11.8%
+130.00N to 140.00N
+UNCH
+7.7400-7.8400
+DN 0.0850
+7.7900
+FOB-R
+Current
+Bid
+12.0%
+122.00N to 132.00N
+UNCH
+7.6600-7.7600
+DN 0.0850
+7.7100
+FOB-R
+Current
+Bid
+12.2%
+122.00N to 132.00N
+UNCH
+7.6600-7.7600
+DN 0.0850
+7.7100
+FOB-R
+Current
+Bid
+12.4%
+122.00N to 132.00N
+UNCH
+7.6600-7.7600
+DN 0.0850
+7.7100
+FOB-R
+Current
+Bid
+12.6%
+114.00N to 124.00N
+UNCH
+7.5800-7.6800
+DN 0.0850
+7.6300
+FOB-R
+Current
+Bid
+12.8%
+114.00N to 124.00N
+UNCH
+7.5800-7.6800
+DN 0.0850
+7.6300
+FOB-R
+Current
+Bid
+13.0%
+125.00N to 135.00N
+UNCH
+7.6900-7.7900
+DN 0.0850
+7.7400
+FOB-R
+Current
+Bid
+13.2%
+125.00N to 135.00N
+UNCH
+7.6900-7.7900
+DN 0.0850
+7.7400
+FOB-R
+Current
+Grain Report for 6/18/2026 - Final
+**This report will not be released on Friday, September 19, 2026 due to the Federal Holiday**
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+June  18,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.4%
+125.00N to 135.00N
+UNCH
+7.6900-7.7900
+DN 0.0850
+7.7400
+FOB-R
+Current
+Bid
+13.6%
+125.00N to 135.00N
+UNCH
+7.6900-7.7900
+DN 0.0850
+7.7400
+FOB-R
+Current
+Bid
+13.8%
+125.00N to 135.00N
+UNCH
+7.6900-7.7900
+DN 0.0850
+7.7400
+FOB-R
+Current
+Bid
+14.0%
+125.00N to 135.00N
+UNCH
+7.6900-7.7900
+DN 0.0850
+7.7400
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3223 | archive date 2026-08-31 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3223/2026-08-31/1348234/ams_3223_01618.pdf
+PDF bytes: 286417
+Extracted text characters: 3859
+PDF publication date: 2026-08-31
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved wheat row (Hard Red Winter / Mills and Processors / Ordinary / FOB-R / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+August  31,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 8/31/2026
+CBOT
+Corn
+515.00 (Sep 26)
+537.75 (Dec 26)
+552.25 (Mar 27)
+558.50 (May 27)
+559.75 (Jul 27)
+529.00 (Sep 27)
+529.50 (Dec 27)
+CBOT
+Soybeans
+1275.25 (Sep 26)
+1288.00 (Nov 26)
+1303.25 (Jan 27)
+1309.00 (Mar 27)
+1314.00 (May 27)
+1316.75 (Jul 27)
+1299.50 (Aug 27)
+CBOT
+Wheat
+756.50 (Sep 26)
+774.00 (Dec 26)
+788.25 (Mar 27)
+793.50 (May 27)
+785.75 (Jul 27)
+786.75 (Sep 27)
+792.25 (Dec 27)
+CBOT
+White Oats
+347.00 (Sep 26)
+373.00 (Dec 26)
+386.50 (Mar 27)
+389.50 (May 27)
+380.75 (Jul 27)
+375.00 (Sep 27)
+385.25 (Dec 27)
+KCBT
+Wheat
+820.25 (Sep 26)
+838.00 (Dec 26)
+851.25 (Mar 27)
+855.00 (May 27)
+844.25 (Jul 27)
+842.00 (Sep 27)
+845.00 (Dec 27)
+MGE
+Wheat
+739.25 (Sep 26)
+763.00 (Dec 26)
+782.00 (Mar 27)
+792.00 (May 27)
+796.25 (Jul 27)
+778.50 (Sep 27)
+785.50 (Dec 27)
+Coarse
+US #1 Hard Red Winter Wheat  (Bulk)
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Bid
+Ordinary
+81.00Z to 91.00Z
+UNCH
+9.1900-9.2900
+DN 0.0625
+9.2400
+FOB-R
+Current
+Bid
+11.0%
+81.00Z to 91.00Z
+UNCH
+9.1900-9.2900
+DN 0.0625
+9.2400
+FOB-R
+Current
+Bid
+11.2%
+81.00Z to 91.00Z
+UNCH
+9.1900-9.2900
+DN 0.0625
+9.2400
+FOB-R
+Current
+Bid
+11.4%
+83.00Z to 93.00Z
+UNCH
+9.2100-9.3100
+DN 0.0625
+9.2600
+FOB-R
+Current
+Bid
+11.6%
+83.00Z to 93.00Z
+UNCH
+9.2100-9.3100
+DN 0.0625
+9.2600
+FOB-R
+Current
+Bid
+11.8%
+83.00Z to 93.00Z
+UNCH
+9.2100-9.3100
+DN 0.0625
+9.2600
+FOB-R
+Current
+Bid
+12.0%
+83.00Z to 93.00Z
+UNCH
+9.2100-9.3100
+DN 0.0625
+9.2600
+FOB-R
+Current
+Bid
+12.2%
+83.00Z to 93.00Z
+UNCH
+9.2100-9.3100
+DN 0.0625
+9.2600
+FOB-R
+Current
+Bid
+12.4%
+83.00Z to 93.00Z
+UNCH
+9.2100-9.3100
+DN 0.0625
+9.2600
+FOB-R
+Current
+Bid
+12.6%
+85.00Z to 95.00Z
+UP 2.00
+9.2300-9.3300
+DN 0.0425
+9.2800
+FOB-R
+Current
+Bid
+12.8%
+87.00Z to 97.00Z
+UNCH
+9.2500-9.3500
+DN 0.0625
+9.3000
+FOB-R
+Current
+Bid
+13.0%
+87.00Z to 97.00Z
+UP 3.00
+9.2500-9.3500
+DN 0.0325
+9.3000
+FOB-R
+Current
+Bid
+13.2%
+87.00Z to 97.00Z
+UP 3.00
+9.2500-9.3500
+DN 0.0325
+9.3000
+FOB-R
+Current
+Bid
+13.4%
+95.00Z to 105.00Z
+UP 3.00
+9.3300-9.4300
+DN 0.0325
+9.3800
+FOB-R
+Current
+Grain Report for 8/31/2026 - Final
+Page 1 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Kansas City Board of Trade Daily Wheat Bids
+AMS Livestock, Poultry and Grain Market News
+MO Dept. of Ag Market News
+August  31,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Bid
+13.6%
+97.00Z to 107.00Z
+UNCH
+9.3500-9.4500
+DN 0.0625
+9.4000
+FOB-R
+Current
+Bid
+13.8%
+98.00Z to 108.00Z
+UNCH
+9.3600-9.4600
+DN 0.0625
+9.4100
+FOB-R
+Current
+Bid
+14.0%
+98.00Z to 108.00Z
+UNCH
+9.3600-9.4600
+DN 0.0625
+9.4100
+FOB-R
+Current
+Page 2 of 2
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3223
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+DIAGNOSTIC COMPLETE — SQLite was not opened or modified; PDFs were not saved to disk.
+PS C:\Users\HP\Desktop\wheatprice_pycharm> .\.venv\Scripts\python.exe scripts/import_historical_reports.py --diagnose --reports 3192 --diagnose-dates 2025-12-24 2025-12-31 2026-04-17 2026-06-18 2026-08-31
+
+==============================================================================
+DIAGNOSTIC: report 3192
+==============================================================================
+
+--- 3192 | archive date 2025-12-24 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3192/2025-12-24/1294201/ams_3192_01460.pdf
+PDF bytes: 313901
+Extracted text characters: 9407
+PDF publication date: 2025-12-24
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved corn row (Yellow Corn / Country Elevators / North Central / DLVD-T / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  24,  2025
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 12/24/2025
+CBOT
+Corn
+451.00 (Mar 26)
+459.00 (May 26)
+464.50 (Jul 26)
+457.25 (Sep 26)
+467.75 (Dec 26)
+480.75 (Mar 27)
+487.50 (May 27)
+CBOT
+Soybeans
+1063.25 (Jan 26)
+1076.50 (Mar 26)
+1087.50 (May 26)
+1098.50 (Jul 26)
+1095.25 (Aug 26)
+1080.25 (Sep 26)
+1084.00 (Nov 26)
+CBOT
+Wheat
+521.75 (Mar 26)
+532.25 (May 26)
+543.75 (Jul 26)
+557.50 (Sep 26)
+575.50 (Dec 26)
+591.25 (Mar 27)
+599.75 (May 27)
+CBOT
+White Oats
+304.00 (Mar 26)
+312.25 (May 26)
+317.50 (Jul 26)
+321.50 (Sep 26)
+332.25 (Dec 26)
+335.75 (Mar 27)
+341.75 (May 27)
+KCBT
+Wheat
+534.00 (Mar 26)
+546.00 (May 26)
+558.50 (Jul 26)
+573.50 (Sep 26)
+592.75 (Dec 26)
+608.50 (Mar 27)
+617.00 (May 27)
+MGE
+Wheat
+580.25 (Mar 26)
+590.25 (May 26)
+603.00 (Jul 26)
+618.75 (Sep 26)
+637.50 (Dec 26)
+650.00 (Mar 27)
+Coarse
+US #2 Yellow Corn  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-36.00H to -17.00H
+UNCH-UP 3.00
+4.1500-4.3400
+UP 0.0350-UP 0.0650
+4.2425
+DLVD-T
+Current
+North Central
+Bid
+-32.00H to -13.00H
+UNCH-UP 2.00
+4.1900-4.3800
+UP 0.0350-UP 0.0550
+4.2738
+DLVD-T
+Jan
+Southwest
+Bid
+-23.00H to -5.00H
+UP 1.00-UNCH
+4.2800-4.4600
+UP 0.0450-UP 0.0350
+4.3350
+DLVD-T
+Current
+Southwest
+Bid
+-20.00H to -6.00H
+UNCH-DN 2.00
+4.3100-4.4500
+UP 0.0350-UP 0.0150
+4.3600
+DLVD-T
+Jan
+South Central
+Bid
+-34.00H to -15.00H
+UNCH
+4.1700-4.3600
+UP 0.0350
+4.2713
+DLVD-T
+Current
+South Central
+Bid
+-33.00H to -12.00H
+UNCH
+4.1800-4.3900
+UP 0.0350
+4.2900
+DLVD-T
+Jan
+North
+Bid
+-41.00H to -17.00H
+UNCH
+4.1000-4.3400
+UP 0.0350
+4.2371
+DLVD-T
+Current
+North
+Bid
+-40.00H to -16.00H
+UNCH
+4.1100-4.3500
+UP 0.0350
+4.2557
+DLVD-T
+Jan
+West
+Bid
+-34.00H to -21.00H
+UP 1.00-UNCH
+4.1700-4.3000
+UP 0.0450-UP 0.0350
+4.2214
+DLVD-T
+Current
+West
+Bid
+-34.00H to -17.00H
+UNCH-UP 2.00
+4.1700-4.3400
+UP 0.0350-UP 0.0550
+4.2371
+DLVD-T
+Jan
+Wabash
+Bid
+-20.00H to -15.00H
+UNCH
+4.3100-4.3600
+UP 0.0350
+4.3275
+DLVD-T
+Current
+Grain Report for 12/24/2025 - Final
+No report 12/25/2025 due to federal holiday.
+Country Elevator-Central Illinois Average Price:
+Corn: 4.25 (-26H)  Soybeans: 10.34 (-29F)
+Page 1 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  24,  2025
+Email us with accessibility issues with this report.
+Wabash
+Bid
+-20.00H to -13.00H
+UNCH
+4.3100-4.3800
+UP 0.0350
+4.3375
+DLVD-T
+Jan
+Little Egypt
+Bid
+-40.00H to 20.00H
+UNCH
+4.1100-4.7100
+UP 0.0350
+4.3400
+DLVD-T
+Current
+Little Egypt
+Bid
+-37.00H to 23.00H
+UNCH
+4.1400-4.7400
+UP 0.0350
+4.3740
+DLVD-T
+Jan
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-15.00H to 6.00H
+UNCH
+4.3600-4.5700
+UP 0.0350
+4.4583
+DLVD-T
+Current
+Chicago
+Bid
+-4.00H to 5.00H
+DN 2.00-UNCH
+4.4700-4.5600
+UP 0.0150-UP 0.0350
+4.5150
+DLVD-T
+Current
+Chicago
+Bid
+-4.00H to 5.00H
+DN 2.00-UNCH
+4.4700-4.5600
+UP 0.0150-UP 0.0350
+4.5150
+DLVD-T
+Dec²
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+16.00H
+UNCH
+4.6700
+UP 0.0350
+4.6700
+DLVD-T
+Current
+Mississippi River
+Bid
+20.00H
+UNCH
+4.7100
+UP 0.0350
+4.7100
+DLVD-T
+Jan
+North Illinois River
+Bid
+-18.00H to -7.00H
+UNCH-UP 3.00
+4.3300-4.4400
+UP 0.0350-UP 0.0650
+4.4017
+DLVD-T
+Current
+North Illinois River
+Bid
+-9.00H to -4.00H
+UNCH
+4.4200-4.4700
+UP 0.0350
+4.4433
+DLVD-T
+Jan
+South Illinois River
+Bid
+-8.00H to -1.00H
+UP 1.00-UP 2.00
+4.4300-4.5000
+UP 0.0450-UP 0.0550
+4.4700
+DLVD-T
+Current
+South Illinois River
+Bid
+-4.00H to 3.00H
+DN 2.00-UP 1.00
+4.4700-4.5400
+UP 0.0150-UP 0.0450
+4.5125
+DLVD-T
+Jan
+US #1  Soybeans  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-34.00F to -15.00F
+UNCH
+10.2925-10.4825
+UP 0.1175
+10.3850
+DLVD-T
+Current
+North Central
+Bid
+-47.00F to -15.00F
+UNCH
+10.1625-10.4825
+UP 0.1175
+10.3700
+DLVD-T
+Jan
+Southwest
+Bid
+-20.00F to 2.00F
+UP 8.00-UNCH
+10.4325-10.6525
+UP 0.1975-UP 0.1175
+10.5196
+DLVD-T
+Current
+Southwest
+Bid
+-18.00F to 3.00F
+UNCH-DN 2.00
+10.4525-10.6625
+UP 0.1175-UP 0.0975
+10.5468
+DLVD-T
+Jan
+South Central
+Bid
+-42.00F to -18.00F
+UNCH-UP 2.00
+10.2125-10.4525
+UP 0.1175-UP 0.1375
+10.3694
+DLVD-T
+Current
+South Central
+Bid
+-40.00F to -19.00F
+UNCH
+10.2325-10.4425
+UP 0.1175
+10.3856
+DLVD-T
+Jan
+North
+Bid
+-52.00F to -28.00F
+UNCH
+10.1125-10.3525
+UP 0.1175
+10.2175
+DLVD-T
+Current
+North
+Bid
+-50.00F to -25.00F
+UNCH
+10.1325-10.3825
+UP 0.1175
+10.2592
+DLVD-T
+Jan
+West
+Bid
+-50.00F to -18.00F
+UNCH-UP 1.00
+10.1325-10.4525
+UP 0.1175-UP 0.1275
+10.2968
+DLVD-T
+Current
+Page 2 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  24,  2025
+Email us with accessibility issues with this report.
+West
+Bid
+-50.00F to -17.00F
+UNCH-DN 1.00
+10.1325-10.4625
+UP 0.1175-UP 0.1075
+10.3082
+DLVD-T
+Jan
+Wabash
+Bid
+-26.00F to -18.00F
+UNCH
+10.3725-10.4525
+UP 0.1175
+10.4192
+DLVD-T
+Current
+Wabash
+Bid
+-20.00F to -18.00F
+UNCH
+10.4325-10.4525
+UP 0.1175
+10.4392
+DLVD-T
+Jan
+Little Egypt
+Bid
+-29.00F to 30.00F
+UP 5.00-UNCH
+10.3425-10.9325
+UP 0.1675-UP 0.1175
+10.5445
+DLVD-T
+Current
+Little Egypt
+Bid
+-28.00F to 32.00F
+UP 1.00-UNCH
+10.3525-10.9525
+UP 0.1275-UP 0.1175
+10.5705
+DLVD-T
+Jan
+Terminal Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+-10.00F
+UNCH-DN 10.00
+10.5325
+UP 0.1175-UP 0.0175
+10.5325
+DLVD-T
+Current
+Chicago
+Bid
+-10.00F
+UNCH-DN 10.00
+10.5325
+UP 0.1175-UP 0.0175
+10.5325
+DLVD-T
+Dec²
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-5.00F to 12.00F
+UNCH
+10.5825-10.7525
+UP 0.1175
+10.6685
+DLVD-T
+Current
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+27.00F
+UNCH
+10.9025
+UP 0.1175
+10.9025
+DLVD-T
+Current
+Mississippi River
+Bid
+30.00F
+UNCH
+10.9325
+UP 0.1175
+10.9325
+DLVD-T
+Jan
+North Illinois River
+Bid
+-17.00F to 0.00F
+UNCH-UP 3.00
+10.4625-10.6325
+UP 0.1175-UP 0.1475
+10.5808
+DLVD-T
+Current
+North Illinois River
+Bid
+-7.00F to 1.00F
+UNCH-UP 1.00
+10.5625-10.6425
+UP 0.1175-UP 0.1275
+10.6075
+DLVD-T
+Jan
+South Illinois River
+Bid
+0.00F to 7.00F
+UP 5.00-UP 2.00
+10.6325-10.7025
+UP 0.1675-UP 0.1375
+10.6750
+DLVD-T
+Current
+South Illinois River
+Bid
+5.00F to 8.00F
+UP 8.00-UP 1.00
+10.6825-10.7125
+UP 0.1975-UP 0.1275
+10.7000
+DLVD-T
+Jan
+US #1 Soft Red Winter Wheat  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Wabash
+Bid
+Ordinary -55.00H to -40.00H
+UNCH
+4.6675-4.8175
+UP 0.0475
+4.7425
+DLVD-T
+Dec
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+South Illinois River
+Bid
+Ordinary
+-40.00N
+UNCH
+5.0375
+UP 0.0525
+5.0375
+DLVD-T
+Jun - Jul
+Page 3 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  24,  2025
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Terminals/Mills/Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+Ordinary -18.00H to -15.00H
+UNCH
+5.0375-5.0675
+UP 0.0475
+5.0525
+DLVD-T
+Current
+Page 4 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3192 | archive date 2025-12-31 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3192/2025-12-31/1295027/ams_3192_01464.pdf
+PDF bytes: 313438
+Extracted text characters: 9091
+PDF publication date: 2025-12-31
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved corn row (Yellow Corn / Country Elevators / North Central / DLVD-T / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  31,  2025
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 12/31/2025
+CBOT
+Corn
+440.25 (Mar 26)
+448.25 (May 26)
+454.50 (Jul 26)
+448.50 (Sep 26)
+460.50 (Dec 26)
+473.50 (Mar 27)
+480.25 (May 27)
+CBOT
+Soybeans
+1030.50 (Jan 26)
+1047.50 (Mar 26)
+1061.00 (May 26)
+1074.25 (Jul 26)
+1072.50 (Aug 26)
+1060.00 (Sep 26)
+1064.50 (Nov 26)
+CBOT
+Wheat
+507.00 (Mar 26)
+518.50 (May 26)
+531.25 (Jul 26)
+545.75 (Sep 26)
+564.75 (Dec 26)
+580.75 (Mar 27)
+589.25 (May 27)
+CBOT
+White Oats
+302.50 (Mar 26)
+310.00 (May 26)
+315.25 (Jul 26)
+319.25 (Sep 26)
+330.00 (Dec 26)
+333.50 (Mar 27)
+339.50 (May 27)
+KCBT
+Wheat
+514.75 (Mar 26)
+528.00 (May 26)
+542.00 (Jul 26)
+557.25 (Sep 26)
+576.75 (Dec 26)
+593.25 (Mar 27)
+601.75 (May 27)
+MGE
+Wheat
+574.00 (Mar 26)
+584.50 (May 26)
+597.75 (Jul 26)
+614.00 (Sep 26)
+633.25 (Dec 26)
+646.00 (Mar 27)
+Coarse
+US #2 Yellow Corn  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-36.00H to -22.00H
+UNCH-DN 5.00
+4.0425-4.1825
+DN 0.0025-DN 0.0525
+4.1339
+DLVD-T
+Current
+North Central
+Bid
+-40.00H to -13.00H
+DN 8.00-UNCH
+4.0025-4.2725
+DN 0.0825-DN 0.0025
+4.1488
+DLVD-T
+Jan
+Southwest
+Bid
+-22.00H to -1.00H
+UNCH-UP 4.00
+4.1825-4.3925
+DN 0.0025-UP 0.0375
+4.2688
+DLVD-T
+Current
+Southwest
+Bid
+-20.00H to -5.00H
+UNCH
+4.2025-4.3525
+DN 0.0025
+4.2575
+DLVD-T
+Jan
+South Central
+Bid
+-30.00H to -15.00H
+UNCH
+4.1025-4.2525
+DN 0.0025
+4.1794
+DLVD-T
+Current
+South Central
+Bid
+-30.00H to -12.00H
+UNCH
+4.1025-4.2825
+DN 0.0025
+4.1869
+DLVD-T
+Jan
+North
+Bid
+-42.00H to -17.00H
+UNCH
+3.9825-4.2325
+DN 0.0025
+4.1325
+DLVD-T
+Current
+North
+Bid
+-41.00H to -16.00H
+UNCH
+3.9925-4.2425
+DN 0.0025
+4.1425
+DLVD-T
+Jan
+West
+Bid
+-33.00H to -21.00H
+DN 1.00-UNCH
+4.0725-4.1925
+DN 0.0125-DN 0.0025
+4.1211
+DLVD-T
+Current
+West
+Bid
+-32.00H to -18.00H
+UNCH
+4.0825-4.2225
+DN 0.0025
+4.1368
+DLVD-T
+Jan
+Wabash
+Bid
+-20.00H to -13.00H
+UNCH
+4.2025-4.2725
+DN 0.0025
+4.2250
+DLVD-T
+Current
+Wabash
+Bid
+-20.00H to -13.00H
+UNCH
+4.2025-4.2725
+DN 0.0025
+4.2300
+DLVD-T
+Jan
+Grain Report for 12/31/2025 - Final
+Country Elevator-Central Illinois Average Price:
+Corn: 4.15 (-26H)  Soybeans: 10.13 (-27F)
+Page 1 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  31,  2025
+Email us with accessibility issues with this report.
+Little Egypt
+Bid
+-30.00H to 20.00H
+UP 9.00-UNCH
+4.1025-4.6025
+UP 0.0875-DN 0.0025
+4.2925
+DLVD-T
+Current
+Little Egypt
+Bid
+-36.00H to 23.00H
+UNCH
+4.0425-4.6325
+DN 0.0025
+4.2685
+DLVD-T
+Jan
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-13.00H to 6.00H
+UNCH
+4.2725-4.4625
+DN 0.0025
+4.3575
+DLVD-T
+Current
+Chicago
+Bid
+-4.00H to 5.00H
+UNCH
+4.3625-4.4525
+DN 0.0025
+4.4075
+DLVD-T
+Current
+Chicago
+Bid
+1.00H to 5.00H
+UNCH
+4.4125-4.4525
+DN 0.0025
+4.4325
+DLVD-T
+Jan¹
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+15.00H
+UNCH
+4.5525
+DN 0.0025
+4.5525
+DLVD-T
+Current
+Mississippi River
+Bid
+22.00H
+UNCH
+4.6225
+DN 0.0025
+4.6225
+DLVD-T
+Jan
+North Illinois River
+Bid
+-9.00H to -5.00H
+UP 1.00-UNCH
+4.3125-4.3525
+UP 0.0075-DN 0.0025
+4.3292
+DLVD-T
+Current
+North Illinois River
+Bid
+-9.00H to -4.00H
+UNCH
+4.3125-4.3625
+DN 0.0025
+4.3375
+DLVD-T
+Jan
+South Illinois River
+Bid
+-9.00H to 1.00H
+UNCH
+4.3125-4.4125
+DN 0.0025
+4.3675
+DLVD-T
+Current
+South Illinois River
+Bid
+-4.00H to 3.00H
+UNCH
+4.3625-4.4325
+DN 0.0025
+4.4050
+DLVD-T
+Jan
+US #1  Soybeans  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-34.00F to -30.00H
+9.9650-10.1750
+DN 0.1575-DN 0.1375
+10.0675
+DLVD-T
+Current
+North Central
+Bid
+-47.00F to -18.00H
+9.8350-10.2950
+DN 0.1575-DN 0.0175
+10.0875
+DLVD-T
+Jan
+Southwest
+Bid
+-20.00F to 0.00H
+10.1050-10.4750
+DN 0.1575-DN 0.0175
+10.2593
+DLVD-T
+Current
+Southwest
+Bid
+-18.00F to 5.00F
+UNCH
+10.1250-10.3550
+DN 0.1575
+10.2250
+DLVD-T
+Jan
+South Central
+Bid
+-38.00F to -15.00H
+9.9250-10.3250
+DN 0.2075-UP 0.0125
+10.1088
+DLVD-T
+Current
+South Central
+Bid
+-49.00H to -15.00H
+9.9850-10.3250
+DN 0.1475-UP 0.0125
+10.1206
+DLVD-T
+Jan
+North
+Bid
+-44.00F to -24.00F
+UNCH
+9.8650-10.0650
+DN 0.1575
+9.9667
+DLVD-T
+Current
+North
+Bid
+-42.00F to -21.00F
+UNCH
+9.8850-10.0950
+DN 0.1575
+9.9850
+DLVD-T
+Jan
+West
+Bid
+-50.00F to -18.00F
+UNCH
+9.8050-10.1250
+DN 0.1575
+9.9921
+DLVD-T
+Current
+West
+Bid
+-50.00F to -10.00F
+UNCH
+9.8050-10.2050
+DN 0.1575
+10.0407
+DLVD-T
+Jan
+Page 2 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  31,  2025
+Email us with accessibility issues with this report.
+Wabash
+Bid
+-26.00F to -18.00F
+UNCH
+10.0450-10.1250
+DN 0.1575
+10.0917
+DLVD-T
+Current
+Wabash
+Bid
+-20.00F to -18.00F
+UNCH
+10.1050-10.1250
+DN 0.1575
+10.1117
+DLVD-T
+Jan
+Little Egypt
+Bid
+-17.00F to 33.00F
+UP 11.00-UNCH
+10.1350-10.6350
+DN 0.0475-DN 0.1575
+10.3130
+DLVD-T
+Current
+Little Egypt
+Bid
+-26.00F to 32.00F
+UNCH
+10.0450-10.6250
+DN 0.1575
+10.2470
+DLVD-T
+Jan
+Terminal Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+-10.00F
+UNCH
+10.2050
+DN 0.1575
+10.2050
+DLVD-T
+Current
+Chicago
+Bid
+-5.00F
+UNCH
+10.2550
+DN 0.1575
+10.2550
+DLVD-T
+Jan¹
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-5.00F to 15.00F
+UNCH
+10.2550-10.4550
+DN 0.1575
+10.3690
+DLVD-T
+Current
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+31.00F
+UNCH
+10.6150
+DN 0.1575
+10.6150
+DLVD-T
+Current
+Mississippi River
+Bid
+31.00F
+UNCH
+10.6150
+DN 0.1575
+10.6150
+DLVD-T
+Jan
+North Illinois River
+Bid
+-3.00F to 2.00F
+UP 2.00-UP 1.00
+10.2750-10.3250
+DN 0.1375-DN 0.1475
+10.2933
+DLVD-T
+Current
+North Illinois River
+Bid
+-4.00F to 1.00F
+UNCH
+10.2650-10.3150
+DN 0.1575
+10.2883
+DLVD-T
+Jan
+South Illinois River
+Bid
+0.00F to 10.00F
+DN 2.00-UNCH
+10.3050-10.4050
+DN 0.1775-DN 0.1575
+10.3650
+DLVD-T
+Current
+South Illinois River
+Bid
+5.00F to 8.00F
+UNCH
+10.3550-10.3850
+DN 0.1575
+10.3725
+DLVD-T
+Jan
+US #1 Soft Red Winter Wheat  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Wabash
+Bid
+Ordinary -55.00H to -40.00H
+UNCH
+4.5200-4.6700
+DN 0.0375
+4.5950
+DLVD-T
+Dec
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+South Illinois River
+Bid
+Ordinary
+-40.00N
+UNCH
+4.9125
+DN 0.0275
+4.9125
+DLVD-T
+Jun - Jul
+Terminals/Mills/Processors - Conventional
+Page 3 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+December  31,  2025
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+Ordinary -18.00H to -15.00H
+UNCH
+4.8900-4.9200
+DN 0.0375
+4.9050
+DLVD-T
+Current
+Page 4 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3192 | archive date 2026-04-17 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3192/2026-04-17/1318514/ams_3192_01537.pdf
+PDF bytes: 314272
+Extracted text characters: 9268
+PDF publication date: 2026-04-17
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved corn row (Yellow Corn / Country Elevators / North Central / DLVD-T / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+April  17,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 4/17/2026
+CBOT
+Corn
+448.75 (May 26)
+457.50 (Jul 26)
+461.25 (Sep 26)
+477.00 (Dec 26)
+491.00 (Mar 27)
+498.50 (May 27)
+502.00 (Jul 27)
+CBOT
+Soybeans
+1167.25 (May 26)
+1183.00 (Jul 26)
+1176.50 (Aug 26)
+1152.25 (Sep 26)
+1156.50 (Nov 26)
+1169.75 (Jan 27)
+1168.50 (Mar 27)
+CBOT
+Wheat
+591.25 (May 26)
+599.25 (Jul 26)
+611.75 (Sep 26)
+630.25 (Dec 26)
+645.75 (Mar 27)
+653.25 (May 27)
+649.75 (Jul 27)
+CBOT
+White Oats
+331.50 (May 26)
+340.25 (Jul 26)
+342.50 (Sep 26)
+343.25 (Dec 26)
+346.75 (Mar 27)
+352.75 (May 27)
+343.25 (Jul 27)
+KCBT
+Wheat
+636.75 (May 26)
+650.00 (Jul 26)
+661.75 (Sep 26)
+676.25 (Dec 26)
+687.75 (Mar 27)
+692.75 (May 27)
+687.00 (Jul 27)
+MGE
+Wheat
+653.25 (May 26)
+670.25 (Jul 26)
+685.50 (Sep 26)
+700.50 (Dec 26)
+711.50 (Mar 27)
+711.00 (May 27)
+706.50 (Jul 27)
+Coarse
+US #2 Yellow Corn  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-30.00K to -17.00K
+UNCH-UP 1.00
+4.1875-4.3175
+UP 0.0025-UP 0.0125
+4.2588
+DLVD-T
+Current
+North Central
+Bid
+-40.00Z to -35.00Z
+UNCH
+4.3700-4.4200
+UP 0.0025
+4.3888
+DLVD-T
+Oct - Nov
+Southwest
+Bid
+-19.00K to 9.00K
+UNCH
+4.2975-4.5775
+UP 0.0025
+4.4038
+DLVD-T
+Current
+Southwest
+Bid
+-52.00Z to -22.00Z
+UNCH
+4.2500-4.5500
+UP 0.0025
+4.3614
+DLVD-T
+Oct - Nov
+South Central
+Bid
+-27.00K to -11.00K
+UNCH
+4.2175-4.3775
+UP 0.0025
+4.2868
+DLVD-T
+Current
+South Central
+Bid
+-44.00Z to -25.00Z
+UNCH
+4.3300-4.5200
+UP 0.0025
+4.4333
+DLVD-T
+Oct - Nov
+North
+Bid
+-35.00K to -15.00K
+UP 3.00-UNCH
+4.1375-4.3375
+UP 0.0325-UP 0.0025
+4.2318
+DLVD-T
+Current
+North
+Bid
+-40.00Z to -35.00Z
+UNCH
+4.3700-4.4200
+UP 0.0025
+4.4071
+DLVD-T
+Oct - Nov
+West
+Bid
+-28.00K to -13.00K
+UNCH
+4.2075-4.3575
+UP 0.0025
+4.2618
+DLVD-T
+Current
+West
+Bid
+-45.00Z to -35.00Z
+UNCH
+4.3200-4.4200
+UP 0.0025
+4.3714
+DLVD-T
+Oct - Nov
+Wabash
+Bid
+-20.00K to -11.00K
+UNCH
+4.2875-4.3775
+UP 0.0025
+4.3350
+DLVD-T
+Current
+Wabash
+Bid
+-40.00Z to -30.00Z
+UNCH
+4.3700-4.4700
+UP 0.0025
+4.4200
+DLVD-T
+Oct - Nov
+Grain Report for 4/17/2026 - Final
+Country Elevator-Central Illinois Average Price:
+Corn: 4.28 (-20K)  Soybeans: 11.42 (-25K)
+Page 1 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+April  17,  2026
+Email us with accessibility issues with this report.
+Little Egypt
+Bid
+-22.00K to 30.00K
+UNCH
+4.2675-4.7875
+UP 0.0025
+4.4675
+DLVD-T
+Current
+Little Egypt
+Bid
+-70.00Z to -15.00Z
+UNCH
+4.0700-4.6200
+UP 0.0025
+4.3080
+DLVD-T
+Oct - Nov
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-10.00K to 2.00K
+UNCH
+4.3875-4.5075
+UP 0.0025
+4.4608
+DLVD-T
+Current
+Chicago
+Bid
+2.00K to 7.00K
+UNCH
+4.5075-4.5575
+UP 0.0025
+4.5325
+DLVD-T
+Current
+Chicago
+Bid
+5.00K to 7.00K
+UNCH
+4.5375-4.5575
+UP 0.0025
+4.5475
+DLVD-T
+May¹
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+33.00K
+UNCH
+4.8175
+UP 0.0025
+4.8175
+DLVD-T
+Current
+Mississippi River
+Bid
+-13.00Z
+UNCH
+4.6400
+UP 0.0025
+4.6400
+DLVD-T
+Oct - Nov
+North Illinois River
+Bid
+-15.00K to 4.00K
+UNCH-UP 2.00
+4.3375-4.5275
+UP 0.0025-UP 0.0225
+4.4825
+DLVD-T
+Current
+North Illinois River
+Bid
+-40.00Z to -30.00Z
+UNCH
+4.3700-4.4700
+UP 0.0025
+4.4350
+DLVD-T
+Oct - Nov
+South Illinois River
+Bid
+0.00K to 9.00K
+UP 17.00-UNCH
+4.4875-4.5775
+UP 0.1725-UP 0.0025
+4.5550
+DLVD-T
+Current
+South Illinois River
+Bid
+-30.00Z to -25.00Z
+UNCH
+4.4700-4.5200
+UP 0.0025
+4.5033
+DLVD-T
+Oct - Nov
+US #1  Soybeans  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-36.00K to -18.00K
+UNCH
+11.3125-11.4925
+UP 0.0350
+11.4175
+DLVD-T
+Current
+North Central
+Bid
+-45.00X to -35.00X
+UNCH
+11.1150-11.2150
+UP 0.0050
+11.1675
+DLVD-T
+Oct - Nov
+Southwest
+Bid
+-45.00K to 1.00K
+UNCH
+11.2225-11.6825
+UP 0.0350
+11.4825
+DLVD-T
+Current
+Southwest
+Bid
+-55.00X to -40.00X
+UNCH
+11.0150-11.1650
+UP 0.0050
+11.1021
+DLVD-T
+Oct - Nov
+South Central
+Bid
+-38.00K to -12.00K
+UNCH
+11.2925-11.5525
+UP 0.0350
+11.4378
+DLVD-T
+Current
+South Central
+Bid
+-51.00X to -32.00X
+UNCH
+11.0550-11.2450
+UP 0.0050
+11.1657
+DLVD-T
+Oct - Nov
+North
+Bid
+-50.00K to -29.00K
+UP 1.00-UNCH
+11.1725-11.3825
+UP 0.0450-UP 0.0350
+11.2292
+DLVD-T
+Current
+North
+Bid
+-65.00X to -45.00X
+UNCH
+10.9150-11.1150
+UP 0.0050
+11.0433
+DLVD-T
+Oct - Nov
+West
+Bid
+-50.00K to -30.00K
+UNCH
+11.1725-11.3725
+UP 0.0350
+11.2825
+DLVD-T
+Current
+West
+Bid
+-55.00X to -35.00X
+UNCH
+11.0150-11.2150
+UP 0.0050
+11.0650
+DLVD-T
+Oct - Nov
+Page 2 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+April  17,  2026
+Email us with accessibility issues with this report.
+Wabash
+Bid
+-25.00K to -18.00K
+UNCH
+11.4225-11.4925
+UP 0.0350
+11.4525
+DLVD-T
+Current
+Wabash
+Bid
+-40.00X to -35.00X
+UNCH
+11.1650-11.2150
+UP 0.0050
+11.1983
+DLVD-T
+Oct - Nov
+Little Egypt
+Bid
+-35.00K to 25.00K
+UNCH
+11.3225-11.9225
+UP 0.0350
+11.5325
+DLVD-T
+Current
+Little Egypt
+Bid
+-73.00X to -20.00X
+UNCH
+10.8350-11.3650
+UP 0.0050
+11.0950
+DLVD-T
+Oct - Nov
+Terminal Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+-10.00K
+UNCH
+11.5725
+UP 0.0350
+11.5725
+DLVD-T
+Current
+Chicago
+Bid
+-10.00K
+UNCH
+11.5725
+UP 0.0350
+11.5725
+DLVD-T
+May¹
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-6.00K to 20.00K
+UNCH
+11.6125-11.8725
+UP 0.0350
+11.7575
+DLVD-T
+Current
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+28.00K
+UP 3.00
+11.9525
+UP 0.0650
+11.9525
+DLVD-T
+Current
+Mississippi River
+Bid
+-16.00X
+UNCH
+11.4050
+UP 0.0050
+11.4050
+DLVD-T
+Oct - Nov
+North Illinois River
+Bid
+-35.00K to -9.00K
+UNCH
+11.3225-11.5825
+UP 0.0350
+11.5175
+DLVD-T
+Current
+North Illinois River
+Bid
+-43.00X to -38.00X
+UNCH
+11.1350-11.1850
+UP 0.0050
+11.1600
+DLVD-T
+Oct - Nov
+South Illinois River
+Bid
+-15.00K to -3.00K
+UP 10.00-UNCH
+11.5225-11.6425
+UP 0.1350-UP 0.0350
+11.5975
+DLVD-T
+Current
+South Illinois River
+Bid
+-35.00X to -30.00X
+UNCH
+11.2150-11.2650
+UP 0.0050
+11.2317
+DLVD-T
+Oct - Nov
+US #1 Soft Red Winter Wheat  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Southwest
+Bid
+Ordinary -48.00N to -37.00N
+UNCH
+5.5125-5.6225
+DN 0.0725
+5.5675
+DLVD-T
+Jun - Jul
+Wabash
+Bid
+Ordinary -45.00N to -40.00N
+UNCH
+5.5425-5.5925
+DN 0.0725
+5.5675
+DLVD-T
+Jun - Jul
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+South Illinois River
+Bid
+Ordinary
+-45.00N
+UNCH
+5.5425
+DN 0.0725
+5.5425
+DLVD-T
+Jun - Jul
+Page 3 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+April  17,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Terminals/Mills/Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+Ordinary
+-50.00K to -15.00K
+UNCH
+5.4125-5.7625
+DN 0.0725
+5.5875
+DLVD-T
+Current
+Page 4 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3192 | archive date 2026-06-18 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3192/2026-06-18/1332478/ams_3192_01580.pdf
+PDF bytes: 314291
+Extracted text characters: 9251
+PDF publication date: 2026-06-18
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved corn row (Yellow Corn / Country Elevators / North Central / DLVD-T / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+June  18,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 6/18/2026
+CBOT
+Corn
+417.50 (Jul 26)
+425.25 (Sep 26)
+444.00 (Dec 26)
+457.75 (Mar 27)
+466.50 (May 27)
+473.00 (Jul 27)
+466.00 (Sep 27)
+CBOT
+Soybeans
+1122.75 (Jul 26)
+1128.25 (Aug 26)
+1128.50 (Sep 26)
+1142.75 (Nov 26)
+1156.50 (Jan 27)
+1163.25 (Mar 27)
+1170.75 (May 27)
+CBOT
+Wheat
+605.75 (Jul 26)
+614.00 (Sep 26)
+630.25 (Dec 26)
+644.25 (Mar 27)
+652.75 (May 27)
+658.00 (Jul 27)
+668.50 (Sep 27)
+CBOT
+White Oats
+313.25 (Jul 26)
+329.50 (Sep 26)
+338.75 (Dec 26)
+350.00 (Mar 27)
+356.00 (May 27)
+347.25 (Jul 27)
+341.50 (Sep 27)
+KCBT
+Wheat
+644.00 (Jul 26)
+651.25 (Sep 26)
+665.75 (Dec 26)
+678.00 (Mar 27)
+686.00 (May 27)
+689.25 (Jul 27)
+698.00 (Sep 27)
+MGE
+Wheat
+623.00 (Jul 26)
+647.75 (Sep 26)
+670.50 (Dec 26)
+689.25 (Mar 27)
+698.50 (May 27)
+706.00 (Jul 27)
+704.50 (Sep 27)
+Coarse
+US #2 Yellow Corn  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-26.00N to -15.00N
+UP 4.00-UNCH
+3.9150-4.0250
+UP 0.0050-DN 0.0350
+3.9550
+DLVD-T
+Current
+North Central
+Bid
+-40.00Z to -35.00Z
+UNCH
+4.0400-4.0900
+DN 0.0475
+4.0613
+DLVD-T
+Oct - Nov
+Southwest
+Bid
+-15.00N to 2.00N
+DN 2.00-UP 2.00
+4.0250-4.1950
+DN 0.0550-DN 0.0150
+4.0764
+DLVD-T
+Current
+Southwest
+Bid
+-53.00Z to -22.00Z
+UNCH
+3.9100-4.2200
+DN 0.0475
+4.0186
+DLVD-T
+Oct - Nov
+South Central
+Bid
+-25.00N to -8.00N
+UNCH
+3.9250-4.0950
+DN 0.0350
+4.0323
+DLVD-T
+Current
+South Central
+Bid
+-40.00Z to -25.00Z
+UNCH
+4.0400-4.1900
+DN 0.0475
+4.1107
+DLVD-T
+Oct - Nov
+North
+Bid
+-45.00N to -15.00N
+DN 3.00-UNCH
+3.7250-4.0250
+DN 0.0650-DN 0.0350
+3.8836
+DLVD-T
+Current
+North
+Bid
+-40.00Z to -35.00Z
+UNCH
+4.0400-4.0900
+DN 0.0475
+4.0700
+DLVD-T
+Oct - Nov
+West
+Bid
+-34.00N to -20.00N
+UNCH
+3.8350-3.9750
+DN 0.0350
+3.9064
+DLVD-T
+Current
+West
+Bid
+-43.00Z to -35.00Z
+UNCH
+4.0100-4.0900
+DN 0.0475
+4.0529
+DLVD-T
+Oct - Nov
+Wabash
+Bid
+-15.00N to -8.00N
+UP 2.00-UNCH
+4.0250-4.0950
+DN 0.0150-DN 0.0350
+4.0500
+DLVD-T
+Current
+Wabash
+Bid
+-35.00Z to -30.00Z
+UNCH
+4.0900-4.1400
+DN 0.0475
+4.1025
+DLVD-T
+Oct - Nov
+Grain Report for 6/18/2026 - Final
+Country Elevator-Central Illinois Average Price:
+Corn: 4.01 (-17N)  Soybeans: 11.13 (-10N)
+Page 1 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+June  18,  2026
+Email us with accessibility issues with this report.
+Little Egypt
+Bid
+-32.00N to 23.00N
+DN 1.00-UNCH
+3.8550-4.4050
+DN 0.0450-DN 0.0350
+4.0675
+DLVD-T
+Current
+Little Egypt
+Bid
+-70.00Z to -15.00Z
+UNCH
+3.7400-4.2900
+DN 0.0475
+3.9780
+DLVD-T
+Oct - Nov
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-10.00N to 17.00N
+UNCH
+4.0750-4.3450
+DN 0.0350
+4.1967
+DLVD-T
+Current
+Chicago
+Bid
+8.00N to 10.00N
+UNCH
+4.2550-4.2750
+DN 0.0350
+4.2650
+DLVD-T
+Current
+Chicago
+Bid
+10.00N
+UNCH
+4.2750
+DN 0.0350
+4.2750
+DLVD-T
+Jul¹
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+24.00N
+DN 1.00
+4.4150
+DN 0.0450
+4.4150
+DLVD-T
+Current
+Mississippi River
+Bid
+-4.00Z
+UNCH
+4.4000
+DN 0.0475
+4.4000
+DLVD-T
+Oct - Nov
+North Illinois River
+Bid
+-10.00N to -4.00N
+UNCH-UP 1.00
+4.0750-4.1350
+DN 0.0350-DN 0.0250
+4.1050
+DLVD-T
+Current
+North Illinois River
+Bid
+-35.00Z to -30.00Z
+UNCH
+4.0900-4.1400
+DN 0.0475
+4.1150
+DLVD-T
+Oct - Nov
+South Illinois River
+Bid
+0.00N to 2.00N
+UNCH
+4.1750-4.1950
+DN 0.0350
+4.1800
+DLVD-T
+Current
+South Illinois River
+Bid
+-30.00Z to -25.00Z
+UNCH
+4.1400-4.1900
+DN 0.0475
+4.1733
+DLVD-T
+Oct - Nov
+US #1  Soybeans  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-25.00N to 5.00N
+UP 10.00-UNCH
+10.9775-11.2775
+UP 0.0075-DN 0.0925
+11.1100
+DLVD-T
+Current
+North Central
+Bid
+-45.00X to -35.00X
+UNCH
+10.9775-11.0775
+DN 0.0650
+11.0425
+DLVD-T
+Oct - Nov
+Southwest
+Bid
+-23.00N to -6.00N
+UNCH
+10.9975-11.1675
+DN 0.0925
+11.0625
+DLVD-T
+Current
+Southwest
+Bid
+-55.00X to -40.00X
+UNCH
+10.8775-11.0275
+DN 0.0650
+10.9632
+DLVD-T
+Oct - Nov
+South Central
+Bid
+-25.00N to -12.00N
+UNCH
+10.9775-11.1075
+DN 0.0925
+11.0488
+DLVD-T
+Current
+South Central
+Bid
+-49.00X to -30.00X
+UNCH
+10.9375-11.1275
+DN 0.0650
+11.0468
+DLVD-T
+Oct - Nov
+North
+Bid
+-65.00N to -45.00N
+UNCH
+10.5775-10.7775
+DN 0.0925
+10.6958
+DLVD-T
+Current
+North
+Bid
+-75.00X to -45.00X
+UNCH
+10.6775-10.9775
+DN 0.0650
+10.8692
+DLVD-T
+Oct - Nov
+West
+Bid
+-47.00N to -10.00N
+UNCH
+10.7575-11.1275
+DN 0.0925
+10.8546
+DLVD-T
+Current
+West
+Bid
+-60.00X to -36.00X
+UNCH
+10.8275-11.0675
+DN 0.0650
+10.9189
+DLVD-T
+Oct - Nov
+Page 2 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+June  18,  2026
+Email us with accessibility issues with this report.
+Wabash
+Bid
+-20.00N
+UP 5.00-UNCH
+11.0275
+DN 0.0425-DN 0.0925
+11.0275
+DLVD-T
+Current
+Wabash
+Bid
+-35.00X
+UNCH
+11.0775
+DN 0.0650
+11.0775
+DLVD-T
+Oct - Nov
+Little Egypt
+Bid
+-37.00N to 24.00N
+UNCH
+10.8575-11.4675
+DN 0.0925
+11.0850
+DLVD-T
+Current
+Little Egypt
+Bid
+-73.00X to -20.00X
+UNCH
+10.6975-11.2275
+DN 0.0650
+10.9575
+DLVD-T
+Oct - Nov
+Terminal Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+-10.00N
+UNCH
+11.1275
+DN 0.0925
+11.1275
+DLVD-T
+Current
+Chicago
+Bid
+-10.00N
+UNCH
+11.1275
+DN 0.0925
+11.1275
+DLVD-T
+Jul¹
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+0.00N to 25.00N
+UNCH-DN 5.00
+11.2275-11.4775
+DN 0.0925-DN 0.1425
+11.3675
+DLVD-T
+Current
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+21.00N
+DN 1.00
+11.4375
+DN 0.1025
+11.4375
+DLVD-T
+Current
+Mississippi River
+Bid
+-11.00X
+UNCH
+11.3175
+DN 0.0650
+11.3175
+DLVD-T
+Oct - Nov
+North Illinois River
+Bid
+-19.00N to -15.00N
+UNCH
+11.0375-11.0775
+DN 0.0925
+11.0558
+DLVD-T
+Current
+North Illinois River
+Bid
+-43.00X to -38.00X
+UNCH
+10.9975-11.0475
+DN 0.0650
+11.0225
+DLVD-T
+Oct - Nov
+South Illinois River
+Bid
+-11.00N to -3.00N
+UNCH
+11.1175-11.1975
+DN 0.0925
+11.1600
+DLVD-T
+Current
+South Illinois River
+Bid
+-35.00X to -30.00X
+UNCH
+11.0775-11.1275
+DN 0.0650
+11.0942
+DLVD-T
+Oct - Nov
+US #1 Soft Red Winter Wheat  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Southwest
+Bid
+Ordinary
+-37.00N
+UNCH
+5.6875
+DN 0.0700
+5.6875
+DLVD-T
+Jun - Jul
+Wabash
+Bid
+Ordinary -45.00N to -40.00N
+UNCH
+5.6075-5.6575
+DN 0.0700
+5.6325
+DLVD-T
+Jun - Jul
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+South Illinois River
+Bid
+Ordinary
+-40.00N
+UNCH
+5.6575
+DN 0.0700
+5.6575
+DLVD-T
+Jun - Jul
+Page 3 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+June  18,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Terminals/Mills/Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+Ordinary -20.00N to -10.00N
+UNCH
+5.8575-5.9575
+DN 0.0700
+5.9075
+DLVD-T
+Current
+Page 4 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+--- 3192 | archive date 2026-08-31 | status Final ---
+PDF URL: https://mymarketnews.ams.usda.gov/filerepo/sites/default/files/3192/2026-08-31/1348241/ams_3192_01630.pdf
+PDF bytes: 314261
+Extracted text characters: 9381
+PDF publication date: 2026-08-31
+CURRENT PARSER ERROR: ValueError('Expected exactly one approved corn row (Yellow Corn / Country Elevators / North Central / DLVD-T / Current), found 0')
+
+EXTRACTED TEXT / RELEVANT EXCERPTS:
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+August  31,  2026
+Email us with accessibility issues with this report.
+Futures Settlements
+Exchange
+Commodity
+Closing Settlement Prices (¢/bu) as of 8/31/2026
+CBOT
+Corn
+515.00 (Sep 26)
+537.75 (Dec 26)
+552.25 (Mar 27)
+558.50 (May 27)
+559.75 (Jul 27)
+529.00 (Sep 27)
+529.50 (Dec 27)
+CBOT
+Soybeans
+1275.25 (Sep 26)
+1288.00 (Nov 26)
+1303.25 (Jan 27)
+1309.00 (Mar 27)
+1314.00 (May 27)
+1316.75 (Jul 27)
+1299.50 (Aug 27)
+CBOT
+Wheat
+756.50 (Sep 26)
+774.00 (Dec 26)
+788.25 (Mar 27)
+793.50 (May 27)
+785.75 (Jul 27)
+786.75 (Sep 27)
+792.25 (Dec 27)
+CBOT
+White Oats
+347.00 (Sep 26)
+373.00 (Dec 26)
+386.50 (Mar 27)
+389.50 (May 27)
+380.75 (Jul 27)
+375.00 (Sep 27)
+385.25 (Dec 27)
+KCBT
+Wheat
+820.25 (Sep 26)
+838.00 (Dec 26)
+851.25 (Mar 27)
+855.00 (May 27)
+844.25 (Jul 27)
+842.00 (Sep 27)
+845.00 (Dec 27)
+MGE
+Wheat
+739.25 (Sep 26)
+763.00 (Dec 26)
+782.00 (Mar 27)
+792.00 (May 27)
+796.25 (Jul 27)
+778.50 (Sep 27)
+785.50 (Dec 27)
+Coarse
+US #2 Yellow Corn  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-25.00U to -10.00U
+UNCH
+4.9000-5.0500
+UP 0.0300
+4.9681
+DLVD-T
+Current
+North Central
+Bid
+-40.00Z to -32.00Z
+UNCH-UP 3.00
+4.9775-5.0575
+UP 0.0125-UP 0.0425
+5.0138
+DLVD-T
+Oct - Nov
+Southwest
+Bid
+-30.00U to -10.00U
+UNCH-UP 2.00
+4.8500-5.0500
+UP 0.0300-UP 0.0500
+4.9525
+DLVD-T
+Current
+Southwest
+Bid
+-54.00Z to -19.00Z
+DN 6.00-UNCH
+4.8375-5.1875
+DN 0.0475-UP 0.0125
+5.0038
+DLVD-T
+Oct - Nov
+South Central
+Bid
+-44.00Z to 0.00U
+4.9375-5.1500
+UP 0.0175-UP 0.0300
+5.0358
+DLVD-T
+Current
+South Central
+Bid
+-44.00Z to -22.00Z
+UNCH
+4.9375-5.1575
+UP 0.0125
+5.0602
+DLVD-T
+Oct - Nov
+North
+Bid
+-60.00Z to -15.00U
+4.7775-5.0000
+UP 0.0675-UP 0.0300
+4.8629
+DLVD-T
+Current
+North
+Bid
+-46.00Z to -25.00Z
+DN 5.00-UNCH
+4.9175-5.1275
+DN 0.0375-UP 0.0125
+5.0204
+DLVD-T
+Oct - Nov
+West
+Bid
+-69.00Z to -21.00U
+4.6875-4.9400
+UP 0.0075-DN 0.0300
+4.8208
+DLVD-T
+Current
+West
+Bid
+-47.00Z to -35.00Z
+UNCH
+4.9075-5.0275
+UP 0.0125
+4.9789
+DLVD-T
+Oct - Nov
+Wabash
+Bid
+-10.00U to -30.00Z
+UNCH
+5.0500-5.0775
+UP 0.0300-UP 0.0125
+5.0683
+DLVD-T
+Current
+Wabash
+Bid
+-35.00Z
+UNCH
+5.0275
+UP 0.0125
+5.0275
+DLVD-T
+Oct - Nov
+Grain Report for 8/31/2026 - Final
+Country Elevator-Central Illinois Average Price:
+Corn: 5.03 (-12U)  Soybeans: 12.76 (-12X)
+Page 1 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+August  31,  2026
+Email us with accessibility issues with this report.
+Little Egypt
+Bid
+-30.00U to -15.00Z
+4.8500-5.2275
+UP 0.0700-DN 0.0225
+5.0092
+DLVD-T
+Current
+Little Egypt
+Bid
+-54.00Z to -7.00Z
+UP 3.00-DN 7.00
+4.8375-5.3075
+UP 0.0425-DN 0.0575
+5.0150
+DLVD-T
+Oct - Nov
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+-30.00Z to 18.00U
+UNCH
+5.0775-5.3300
+UP 0.0125-UP 0.0300
+5.2013
+DLVD-T
+Current
+Chicago
+Bid
+15.00U to 20.00U
+UNCH
+5.3000-5.3500
+UP 0.0300
+5.3250
+DLVD-T
+Current
+Chicago
+Bid
+20.00U
+UNCH
+5.3500
+UP 0.0300
+5.3500
+DLVD-T
+Sep¹
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+14.00U
+UNCH
+5.2900
+UP 0.0300
+5.2900
+DLVD-T
+Current
+Mississippi River
+Bid
+-11.00Z
+UNCH
+5.2675
+UP 0.0125
+5.2675
+DLVD-T
+Oct - Nov
+North Illinois River
+Bid
+-10.00U to -5.00U
+UNCH
+5.0500-5.1000
+UP 0.0300
+5.0733
+DLVD-T
+Current
+North Illinois River
+Bid
+-32.00Z to -4.00Z
+UNCH
+5.0575-5.3375
+UP 0.0125
+5.1875
+DLVD-T
+Oct - Nov
+South Illinois River
+Bid
+-5.00U to 4.00U
+UNCH-DN 1.00
+5.1000-5.1900
+UP 0.0300-UP 0.0200
+5.1394
+DLVD-T
+Current
+South Illinois River
+Bid
+-30.00Z to -22.00Z
+UNCH
+5.0775-5.1575
+UP 0.0125
+5.1300
+DLVD-T
+Oct - Nov
+US #1  Soybeans  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+North Central
+Bid
+-40.00X to 15.00X
+DN 22.00-UNCH
+12.4800-13.0300
+DN 0.2200-UNCH
+12.8043
+DLVD-T
+Current
+North Central
+Bid
+-40.00X to -25.00X
+UNCH
+12.4800-12.6300
+UNCH
+12.5488
+DLVD-T
+Oct - Nov
+Southwest
+Bid
+-35.00X to -10.00X
+DN 5.00-UNCH
+12.5300-12.7800
+DN 0.0500-UNCH
+12.6371
+DLVD-T
+Current
+Southwest
+Bid
+-35.00X to -21.00X
+UP 2.00-UP 3.00
+12.5300-12.6700
+UP 0.0200-UP 0.0300
+12.5557
+DLVD-T
+Oct - Nov
+South Central
+Bid
+-35.00X to 2.00X
+DN 3.00-UNCH
+12.5300-12.9000
+DN 0.0300-UNCH
+12.7588
+DLVD-T
+Current
+South Central
+Bid
+-48.00X to -27.00X
+UNCH
+12.4000-12.6100
+UNCH
+12.5213
+DLVD-T
+Oct - Nov
+North
+Bid
+-56.00X to -30.00X
+UNCH
+12.3200-12.5800
+UNCH
+12.4267
+DLVD-T
+Current
+North
+Bid
+-67.00X to -40.00X
+UNCH
+12.2100-12.4800
+UNCH
+12.3617
+DLVD-T
+Oct - Nov
+West
+Bid
+-54.00X to -8.00X
+DN 4.00-DN 2.00
+12.3400-12.8000
+DN 0.0400-DN 0.0200
+12.5417
+DLVD-T
+Current
+West
+Bid
+-57.00X to -36.00X
+UNCH-DN 1.00
+12.3100-12.5200
+UNCH-DN 0.0100
+12.3886
+DLVD-T
+Oct - Nov
+Page 2 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+August  31,  2026
+Email us with accessibility issues with this report.
+Wabash
+Bid
+-25.00X to -20.00X
+UNCH
+12.6300-12.6800
+UNCH
+12.6633
+DLVD-T
+Current
+Wabash
+Bid
+-40.00X to -35.00X
+UNCH
+12.4800-12.5300
+UNCH
+12.5133
+DLVD-T
+Oct - Nov
+Little Egypt
+Bid
+-35.00X to 10.00X
+UNCH-DN 8.00
+12.5300-12.9800
+UNCH-DN 0.0800
+12.6875
+DLVD-T
+Current
+Little Egypt
+Bid
+-42.00X to 6.00X
+UP 4.00-UNCH
+12.4600-12.9400
+UP 0.0400-UNCH
+12.6100
+DLVD-T
+Oct - Nov
+Terminal Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+10.00X to 25.00X
+UP 20.00-UNCH
+12.9800-13.1300
+UP 0.2000-UNCH
+13.0550
+DLVD-T
+Current
+Chicago
+Bid
+-20.00X to 10.00X
+UNCH-DN 15.00
+12.6800-12.9800
+UNCH-DN 0.1500
+12.8300
+DLVD-T
+Sep¹
+Mills and Processors - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Central
+Bid
+22.00X to 40.00X
+DN 3.00-UP 10.00
+13.1000-13.2800
+DN 0.0300-UP 0.1000
+13.1840
+DLVD-T
+Current
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Mississippi River
+Bid
+20.00X
+UNCH
+13.0800
+UNCH
+13.0800
+DLVD-T
+Current
+Mississippi River
+Bid
+2.00X
+UNCH
+12.9000
+UNCH
+12.9000
+DLVD-T
+Oct - Nov
+North Illinois River
+Bid
+-10.00X to -5.00X
+UNCH
+12.7800-12.8300
+UNCH
+12.8033
+DLVD-T
+Current
+North Illinois River
+Bid
+-35.00X to -18.00X
+UNCH
+12.5300-12.7000
+UNCH
+12.5967
+DLVD-T
+Oct - Nov
+South Illinois River
+Bid
+-20.00X to 10.00X
+UNCH
+12.6800-12.9800
+UNCH
+12.8750
+DLVD-T
+Current
+South Illinois River
+Bid
+-25.00X to -23.00X
+UNCH
+12.6300-12.6500
+UNCH
+12.6350
+DLVD-T
+Oct - Nov
+US #1 Soft Red Winter Wheat  (Bulk)
+Country Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Southwest
+Bid
+Ordinary
+-55.00N
+7.3075
+7.3075
+DLVD-T
+Jun - Jul
+Wabash
+Bid
+Ordinary -70.00U to -55.00U
+UNCH
+6.8650-7.0150
+DN 0.1050
+6.9400
+DLVD-T
+Aug
+Barge Loading Elevators - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+South Illinois River
+Bid
+Ordinary
+-45.00N
+UNCH
+7.4075
+DN 0.0650
+7.4075
+DLVD-T
+Jun - Jul
+Page 3 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+Illinois Grain Bids
+AMS Livestock, Poultry and Grain Market News
+IL Dept. of Ag Market News
+August  31,  2026
+Email us with accessibility issues with this report.
+Explanatory Notes:
+Price & Basis Values quoted are for Current Delivery, unless otherwise noted.
+CBOT/KCBT/MGE Trade month symbols:  F January; G February; H March; J April; K May; M June; N July; Q August; U September; V October; X November; Z December.
+Freight Codes:
+ FOB: Freight On Board
+ DLVD: Delivered
+ CIF: Cost, Insurance, and Freight
+ T: Truck, R: Rail, B: Barge, T/R: Truck/Rail, R/B: Rail/Barge, T/R/B: Truck/Rail/Barge, OV: Ocean Vessel
+
+Trade Regions / Misc Info:
+ For more information, click here
+Terminals/Mills/Processors - Conventional
+Region/Location
+Sale Type
+Protein
+Basis (¢/Bu)
+Basis Change
+Price($/Bu)
+Price Change
+Average Year Ago
+Freight
+Delivery
+Chicago
+Bid
+Ordinary
+-15.00U to -5.00U
+UNCH
+7.4150-7.5150
+DN 0.1050
+7.4650
+DLVD-T
+Current
+Page 4 of 4
+USDA AMS Livestock, Poultry & Grain Market News
+General inquiries, please call:  (202) 720-1990 or email:  mymarketnews@usda.gov
+https://mymarketnews.ams.usda.gov/
+https://mymarketnews.ams.usda.gov/viewReport/3192
+|
+http://www.ams.usda.gov/lpgmn
+Source:
+
+
+DIAGNOSTIC COMPLETE — SQLite was not opened or modified; PDFs were not saved to disk.
+PS C:\Users\HP\Desktop\wheatprice_pycharm>
