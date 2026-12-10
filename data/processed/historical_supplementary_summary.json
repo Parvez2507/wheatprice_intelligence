@@ -1,0 +1,35 @@
+{
+  "dataset": "historical_prices only",
+  "classification": "SUPPLEMENTARY / NOT ASSESSED PRIMARY DATA",
+  "rows": 213,
+  "train_rows": 127,
+  "validation_rows": 43,
+  "test_rows": 43,
+  "train_dates": [
+    "2025-11-18",
+    "2026-06-24"
+  ],
+  "validation_dates": [
+    "2026-06-24",
+    "2026-08-28"
+  ],
+  "test_dates": [
+    "2026-08-28",
+    "2026-11-09"
+  ],
+  "selected_on_validation": {
+    "Ridge Regression": {
+      "lookback": 1,
+      "feature_set": "wheat_plus_corn",
+      "alpha": 1.0,
+      "validation_MAE": 0.12693798450054683
+    },
+    "Random Forest": {
+      "lookback": 1,
+      "feature_set": "wheat_only",
+      "alpha": null,
+      "validation_MAE": 0.22628096268436979
+    }
+  },
+  "note": "Historical archive was downloaded retrospectively. This experiment is supplementary; it cannot replace post-approval primary observations or prove real-time availability."
+}

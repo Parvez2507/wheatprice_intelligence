@@ -1,0 +1,7 @@
+check,configuration,test_n,test_MAE,test_RMSE
+lookback_1_vs_2,"(1, 'wheat_only', 1.0)",215,0.1460688272694183,0.1903327581803635
+lookback_1_vs_2,"(2, 'wheat_only', 1.0)",215,0.11055186546128419,0.15296424095434044
+wheat_only_vs_wheat_plus_corn,"(2, 'wheat_only', 1.0)",215,0.11055186546128419,0.15296424095434044
+wheat_only_vs_wheat_plus_corn,"(2, 'wheat_plus_corn', 1.0)",215,0.3628865151614856,0.4673181580514535
+ridge_alpha_1_vs_10,"(2, 'wheat_only', 1.0)",215,0.11055186546128419,0.15296424095434044
+ridge_alpha_1_vs_10,"(2, 'wheat_only', 10.0)",215,0.3164145765532883,0.3834421819963103

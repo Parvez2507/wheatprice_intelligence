@@ -1,0 +1,11 @@
+{
+    "report_id": "3223",
+    "report_name": "Kansas City Board of Trade Daily Wheat Bids",
+    "source_url": "https://www.ams.usda.gov/mnreports/ams_3223.pdf",
+    "retrieved_at_tashkent": "2026-12-09T10:00:20.316279+05:00",
+    "sha256": "7b349d2589495135170cfe56441105040bfce70db64354fcb6746849810ac93c",
+    "filename": "report_3223_20261209T100020+0500_7b349d25.pdf",
+    "page_count": 2,
+    "report_date": null,
+    "report_date_status": "requires_manual_verification"
+}

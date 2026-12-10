@@ -10,5 +10,6 @@ matplotlib>=3.9
 pytest>=8.0
 PyYAML>=6.0
 beautifulsoup4>=4.12
+scikit-learn
 
 fitz

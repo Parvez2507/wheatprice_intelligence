@@ -1,7 +1,8 @@
 project:
   name: WheatPrice Intelligence
   timezone: Asia/Tashkent
-  prediction_cutoff: "06:00"
+  prediction_cutoff: null  # removed by supervisor-approved protocol amendment
+  data_availability_policy: "Use captured approved observations regardless of retrieval time; retain retrieved_at for provenance."
   forecast_horizon_trading_days: 1
   target_matched_observations: 20
   actual_assessed_collection_start: null

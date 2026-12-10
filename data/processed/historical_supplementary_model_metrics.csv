@@ -1,0 +1,4 @@
+model,configuration_selected_on_validation,test_n,test_MAE,test_RMSE
+Persistence,latest wheat price,43,0.08459302325581392,0.09906613365428824
+Ridge Regression,"{""lookback"": 1, ""feature_set"": ""wheat_plus_corn"", ""alpha"": 1.0, ""validation_MAE"": 0.12693798450054683}",43,0.10571197215953285,0.12619563333018002
+Random Forest,"{""lookback"": 1, ""feature_set"": ""wheat_only"", ""alpha"": null, ""validation_MAE"": 0.22628096268436979}",43,0.1440300274054087,0.1928922266887217

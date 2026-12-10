@@ -6,7 +6,7 @@ Exploratory one-trading-day-ahead forecasting of a defined Kansas City wheat cas
 - Wheat: USDA AMS Report 3223; Mills and Processors -> Bid -> Ordinary protein -> FOB-R -> Current delivery -> Average; US No. 1 Hard Red Winter Wheat; USD/bushel.
 - Corn: USDA AMS Report 3192; Country Elevators - Conventional -> North Central -> Bid -> DLVD-T -> Current delivery -> Average; US No. 2 Yellow Corn; USD/bushel.
 - Forecast horizon: one subsequent trading day.
-- Prediction cutoff: 06:00 Asia/Tashkent (UTC+5), only after both required reports and all inputs have been received.
+- Data availability amendment: no fixed 06:00 exclusion; use approved observations regardless of retrieval time, retain `retrieved_at`, and archive forecasts before target outcomes become available.
 - Primary assessed observations: collected by this system after written approval. Earlier feasibility records remain separate.
 - Models: Persistence, Ridge Regression, Random Forest.
 - Target: 20 complete matched observations, not a guaranteed sample size.

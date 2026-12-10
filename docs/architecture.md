@@ -28,4 +28,4 @@ USDA public PDFs (3223, 3192)
  Streamlit dashboard + evaluation
 ```
 
-All prediction inputs must have been received by 06:00 Asia/Tashkent. Archive each forecast before its target outcome arrives.
+Per the supervisor-approved amendment, there is no fixed 06:00 exclusion for captured inputs. Preserve `retrieved_at` provenance and ensure every forecast is archived before its target outcome becomes available.

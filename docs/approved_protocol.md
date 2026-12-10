@@ -14,9 +14,10 @@ Missing or changed specifications are flagged. Never silently substitute another
 ## Collection and prediction
 - Record actual first assessed collection date/time.
 - Keep pre-approval feasibility records separate.
-- Prediction cutoff: 06:00 Asia/Tashkent (UTC+5).
-- Both required reports and all required inputs must have been received before prediction.
-- Archive prediction, model version, input versions and timestamps before outcome arrival.
+- The original fixed 06:00 Asia/Tashkent prediction cutoff has been removed by the supervisor-approved amendment communicated by the student.
+- Do not exclude an otherwise valid approved observation solely because its `retrieved_at` time is after 06:00. Preserve the original retrieval timestamp for provenance and analysis.
+- Use only inputs actually captured before the target wheat outcome becomes available; archive each forecast, model version, input versions and timestamps before that outcome arrives.
+- This amendment changes the availability rule; it does not authorise retrospective reconstruction of missed forecasts.
 - Missed forecasts remain missed; never reconstruct retrospectively.
 - Preserve original and revised source responses separately.
 - Final outcome cutoff: 12 December 2026, 06:00 Asia/Tashkent. If unavailable, mark `unobserved`; do not substitute a later date or extend the deadline.
