@@ -1,4 +1,4 @@
-model,test_n,test_MAE,test_RMSE,selected_config
-Persistence,215,0.09441860465116285,0.12400018754674492,latest observed wheat cash bid
-Ridge Regression,215,0.39442885278632067,0.5066336822276367,"{""lookback"": 1, ""feature_set"": ""wheat_plus_corn"", ""alpha"": 1.0, ""validation_MAE"": 0.11657058639725904}"
-Random Forest,215,0.9064315803246049,1.1083266608333384,"{""lookback"": 2, ""feature_set"": ""wheat_only"", ""alpha"": null, ""validation_MAE"": 0.2409490476190467}"
+strategy,model,train_n,validation_n,test_n,validation_MAE,validation_RMSE,test_MAE,test_RMSE,selected_config
+revised_chronological_60_20_20,Persistence,136,46,46,0.13173913043478286,0.16178185796070416,0.07380434782608693,0.08987763420581776,latest observed wheat cash bid
+revised_chronological_60_20_20,Ridge Regression,136,46,46,0.1299457250763363,0.1647644088589591,0.07932668664320265,0.09420540558076203,"{""lookback"": 2, ""feature_set"": ""wheat_only"", ""alpha"": 1.0, ""validation_MAE"": 0.1299457250763363, ""validation_RMSE"": 0.1647644088589591}"
+revised_chronological_60_20_20,Random Forest,136,46,46,0.3602987605012348,0.4880227713017535,0.10618610207740867,0.13212821262959995,"{""lookback"": 1, ""feature_set"": ""wheat_only"", ""alpha"": null, ""validation_MAE"": 0.3602987605012348, ""validation_RMSE"": 0.4880227713017535}"

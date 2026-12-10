@@ -104,3 +104,34 @@ def test_combined_loader_rejects_unknown_source(tmp_path):
     import pytest
     with pytest.raises(ValueError):
         load_price_panel("all_data", tmp_path / "does_not_exist.sqlite")
+
+
+def test_initial_validation_split_reproduces_original_10_3_structure():
+    from scripts.run_main_ml import split_initial_10_3
+    import pandas as pd
+
+    frame = pd.DataFrame({"origin_date": range(228)})
+    train, validation, test = split_initial_10_3(frame)
+    assert (len(train), len(validation), len(test)) == (10, 3, 215)
+    assert train.iloc[-1, 0] < validation.iloc[0, 0]
+    assert validation.iloc[-1, 0] < test.iloc[0, 0]
+
+
+def test_revised_validation_split_is_chronological_60_20_20():
+    from scripts.run_main_ml import split_chronological_60_20_20
+    import pandas as pd
+
+    frame = pd.DataFrame({"origin_date": range(228)})
+    train, validation, test = split_chronological_60_20_20(frame)
+    assert (len(train), len(validation), len(test)) == (136, 46, 46)
+    assert train.iloc[-1, 0] < validation.iloc[0, 0]
+    assert validation.iloc[-1, 0] < test.iloc[0, 0]
+
+
+def test_revised_split_rejects_too_small_dataset():
+    from scripts.run_main_ml import split_chronological_60_20_20
+    import pandas as pd
+    import pytest
+
+    with pytest.raises(ValueError):
+        split_chronological_60_20_20(pd.DataFrame({"origin_date": range(2)}))

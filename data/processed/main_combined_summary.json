@@ -1,59 +1,170 @@
 {
   "dataset": "combined historical archive + post-approval primary collection",
   "merge_rule": "primary observation wins on exact series/date overlap; historical fills only absent exact keys",
-  "imputation": "none; missing features/targets are not synthesized",
-  "rows": 228,
-  "train_rows": 10,
-  "validation_rows": 3,
-  "test_rows": 215,
-  "train_origin_dates": [
-    "2025-11-12",
-    "2025-12-03"
-  ],
-  "validation_origin_dates": [
-    "2025-12-04",
-    "2025-12-08"
-  ],
-  "test_origin_dates": [
-    "2025-12-09",
-    "2026-11-24"
-  ],
-  "selected_on_validation": {
-    "Ridge Regression": {
-      "lookback": 1,
-      "feature_set": "wheat_plus_corn",
-      "alpha": 1.0,
-      "validation_MAE": 0.11657058639725904
+  "missing_data_policy": "No statistical imputation. A missing exact-date feature or target is not fabricated; incomplete supervised rows are excluded.",
+  "total_complete_rows": 228,
+  "initial_strategy": {
+    "strategy": "initial_10_train_3_validation",
+    "split_sizes": {
+      "train": 10,
+      "validation": 3,
+      "test": 215
     },
-    "Random Forest": {
-      "lookback": 2,
-      "feature_set": "wheat_only",
-      "alpha": null,
-      "validation_MAE": 0.2409490476190467
-    }
+    "train_dates": {
+      "first_origin": "2025-11-12",
+      "last_origin": "2025-12-03",
+      "first_target": "2025-11-13",
+      "last_target": "2025-12-04"
+    },
+    "validation_dates": {
+      "first_origin": "2025-12-04",
+      "last_origin": "2025-12-08",
+      "first_target": "2025-12-05",
+      "last_target": "2025-12-09"
+    },
+    "test_dates": {
+      "first_origin": "2025-12-09",
+      "last_origin": "2026-11-24",
+      "first_target": "2025-12-10",
+      "last_target": "2026-11-25"
+    },
+    "selected_on_validation": {
+      "Ridge Regression": {
+        "lookback": 1,
+        "feature_set": "wheat_plus_corn",
+        "alpha": 1.0,
+        "validation_MAE": 0.11657058639725904,
+        "validation_RMSE": 0.14811374808977554
+      },
+      "Random Forest": {
+        "lookback": 2,
+        "feature_set": "wheat_only",
+        "alpha": null,
+        "validation_MAE": 0.24094904761904581,
+        "validation_RMSE": 0.2632690832877873
+      }
+    },
+    "metrics": [
+      {
+        "strategy": "initial_10_train_3_validation",
+        "model": "Persistence",
+        "train_n": 10,
+        "validation_n": 3,
+        "test_n": 215,
+        "validation_MAE": 0.0866666666666666,
+        "validation_RMSE": 0.13233480267866046,
+        "test_MAE": 0.09441860465116285,
+        "test_RMSE": 0.12400018754674492,
+        "selected_config": "latest observed wheat cash bid"
+      },
+      {
+        "strategy": "initial_10_train_3_validation",
+        "model": "Ridge Regression",
+        "train_n": 10,
+        "validation_n": 3,
+        "test_n": 215,
+        "validation_MAE": 0.11657058639725904,
+        "validation_RMSE": 0.14811374808977554,
+        "test_MAE": 0.39442885278632067,
+        "test_RMSE": 0.5066336822276367,
+        "selected_config": "{\"lookback\": 1, \"feature_set\": \"wheat_plus_corn\", \"alpha\": 1.0, \"validation_MAE\": 0.11657058639725904, \"validation_RMSE\": 0.14811374808977554}"
+      },
+      {
+        "strategy": "initial_10_train_3_validation",
+        "model": "Random Forest",
+        "train_n": 10,
+        "validation_n": 3,
+        "test_n": 215,
+        "validation_MAE": 0.24094904761904581,
+        "validation_RMSE": 0.2632690832877873,
+        "test_MAE": 0.9064315803246055,
+        "test_RMSE": 1.1083266608333389,
+        "selected_config": "{\"lookback\": 2, \"feature_set\": \"wheat_only\", \"alpha\": null, \"validation_MAE\": 0.24094904761904581, \"validation_RMSE\": 0.2632690832877873}"
+      }
+    ]
   },
-  "test_metrics": [
-    {
-      "model": "Persistence",
-      "test_n": 215,
-      "test_MAE": 0.09441860465116285,
-      "test_RMSE": 0.12400018754674492,
-      "selected_config": "latest observed wheat cash bid"
+  "revised_strategy": {
+    "strategy": "revised_chronological_60_20_20",
+    "split_sizes": {
+      "train": 136,
+      "validation": 46,
+      "test": 46
     },
-    {
-      "model": "Ridge Regression",
-      "test_n": 215,
-      "test_MAE": 0.39442885278632067,
-      "test_RMSE": 0.5066336822276367,
-      "selected_config": "{\"lookback\": 1, \"feature_set\": \"wheat_plus_corn\", \"alpha\": 1.0, \"validation_MAE\": 0.11657058639725904}"
+    "train_dates": {
+      "first_origin": "2025-11-12",
+      "last_origin": "2026-06-30",
+      "first_target": "2025-11-13",
+      "last_target": "2026-07-01"
     },
-    {
-      "model": "Random Forest",
-      "test_n": 215,
-      "test_MAE": 0.9064315803246049,
-      "test_RMSE": 1.1083266608333384,
-      "selected_config": "{\"lookback\": 2, \"feature_set\": \"wheat_only\", \"alpha\": null, \"validation_MAE\": 0.2409490476190467}"
-    }
-  ],
-  "warning": "Retrospective metrics do not prove that every historical predictor was available at a live forecast timestamp. Preserve publication/retrieval timestamps and discuss this limitation."
+    "validation_dates": {
+      "first_origin": "2026-07-07",
+      "last_origin": "2026-09-10",
+      "first_target": "2026-07-08",
+      "last_target": "2026-09-11"
+    },
+    "test_dates": {
+      "first_origin": "2026-09-11",
+      "last_origin": "2026-11-24",
+      "first_target": "2026-09-14",
+      "last_target": "2026-11-25"
+    },
+    "selected_on_validation": {
+      "Ridge Regression": {
+        "lookback": 2,
+        "feature_set": "wheat_only",
+        "alpha": 1.0,
+        "validation_MAE": 0.1299457250763363,
+        "validation_RMSE": 0.1647644088589591
+      },
+      "Random Forest": {
+        "lookback": 1,
+        "feature_set": "wheat_only",
+        "alpha": null,
+        "validation_MAE": 0.3602987605012348,
+        "validation_RMSE": 0.4880227713017535
+      }
+    },
+    "metrics": [
+      {
+        "strategy": "revised_chronological_60_20_20",
+        "model": "Persistence",
+        "train_n": 136,
+        "validation_n": 46,
+        "test_n": 46,
+        "validation_MAE": 0.13173913043478286,
+        "validation_RMSE": 0.16178185796070416,
+        "test_MAE": 0.07380434782608693,
+        "test_RMSE": 0.08987763420581776,
+        "selected_config": "latest observed wheat cash bid"
+      },
+      {
+        "strategy": "revised_chronological_60_20_20",
+        "model": "Ridge Regression",
+        "train_n": 136,
+        "validation_n": 46,
+        "test_n": 46,
+        "validation_MAE": 0.1299457250763363,
+        "validation_RMSE": 0.1647644088589591,
+        "test_MAE": 0.07932668664320265,
+        "test_RMSE": 0.09420540558076203,
+        "selected_config": "{\"lookback\": 2, \"feature_set\": \"wheat_only\", \"alpha\": 1.0, \"validation_MAE\": 0.1299457250763363, \"validation_RMSE\": 0.1647644088589591}"
+      },
+      {
+        "strategy": "revised_chronological_60_20_20",
+        "model": "Random Forest",
+        "train_n": 136,
+        "validation_n": 46,
+        "test_n": 46,
+        "validation_MAE": 0.3602987605012348,
+        "validation_RMSE": 0.4880227713017535,
+        "test_MAE": 0.10618610207740867,
+        "test_RMSE": 0.13212821262959995,
+        "selected_config": "{\"lookback\": 1, \"feature_set\": \"wheat_only\", \"alpha\": null, \"validation_MAE\": 0.3602987605012348, \"validation_RMSE\": 0.4880227713017535}"
+      }
+    ]
+  },
+  "primary_assessed_strategy": "revised_chronological_60_20_20",
+  "methodological_note": "The initial 10/3 split was retained and rerun for transparent comparison. The teacher subsequently approved chronological 60/20/20. Metrics across the two strategies are not a controlled like-for-like comparison because their training, validation, and test sizes and date windows differ. The revised split is used as the assessed main result because it provides a larger chronological training and validation sample, not because its test result was selected after inspection.",
+  "test_leakage_control": "Feature/configuration selection uses validation only. Test data is used once for final evaluation and is not used to select settings.",
+  "retrospective_availability_warning": "Historical archive values were retrieved retrospectively. Their original publication-time availability at a live forecast cutoff is not proven by the archive import timestamp; this limitation must be disclosed."
 }

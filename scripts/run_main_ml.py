@@ -1,8 +1,8 @@
-"""Main assessed one-report-step-ahead experiment on combined USDA data.
+"""Run and document both the initial and revised chronological split strategies.
 
-Historical archive observations and post-approval primary observations are
-combined by exact series/date. Primary records take precedence on overlaps.
-No target or feature values are imputed.
+The assessed main result uses the teacher-approved chronological 60/20/20 split.
+The initial 10-train / 3-validation / remaining-test strategy is rerun and
+retained as a transparent methodological comparison, not silently discarded.
 """
 from __future__ import annotations
 
@@ -20,11 +20,9 @@ from sklearn.preprocessing import StandardScaler
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from src.modeling.dataset import DB_PATH, prepare_dataset
+from src.modeling.dataset import DB_PATH, prepare_dataset  # noqa: E402
 
 OUTPUT_DIR = ROOT / "data" / "processed"
-TRAIN_ORIGINS = 10
-VALIDATION_ORIGINS = 3
 
 
 def feature_columns(lookback: int, feature_set: str) -> list[str]:
@@ -44,8 +42,12 @@ def make_model(model_name: str, alpha: float = 1.0):
         ])
     if model_name == "Random Forest":
         return RandomForestRegressor(
-            n_estimators=300, max_depth=3, min_samples_leaf=3,
-            max_features=1.0, random_state=42, n_jobs=-1,
+            n_estimators=300,
+            max_depth=3,
+            min_samples_leaf=3,
+            max_features=1.0,
+            random_state=42,
+            n_jobs=-1,
         )
     raise ValueError(model_name)
 
@@ -58,20 +60,31 @@ def rmse(y_true, y_pred) -> float:
     return float(np.sqrt(mean_squared_error(y_true, y_pred)))
 
 
-def split_approved(frame: pd.DataFrame):
-    minimum = TRAIN_ORIGINS + VALIDATION_ORIGINS + 1
-    if len(frame) < minimum:
-        raise ValueError(
-            f"Only {len(frame)} complete rows; at least {minimum} are required "
-            "for the approved 10-train / 3-validation / 1-test structure."
-        )
-    train = frame.iloc[:TRAIN_ORIGINS].copy()
-    validation = frame.iloc[TRAIN_ORIGINS:TRAIN_ORIGINS + VALIDATION_ORIGINS].copy()
-    test = frame.iloc[TRAIN_ORIGINS + VALIDATION_ORIGINS:].copy()
+def split_initial_10_3(frame: pd.DataFrame):
+    """Reproduce the original chronological split exactly: 10 / 3 / remainder."""
+    if len(frame) < 14:
+        raise ValueError(f"Initial split requires at least 14 rows; received {len(frame)}")
+    return (
+        frame.iloc[:10].copy(),
+        frame.iloc[10:13].copy(),
+        frame.iloc[13:].copy(),
+    )
+
+
+def split_chronological_60_20_20(frame: pd.DataFrame):
+    """Teacher-approved chronological 60/20/20 split; no shuffling."""
+    n = len(frame)
+    train_end = int(n * 0.60)
+    validation_end = int(n * 0.80)
+    train = frame.iloc[:train_end].copy()
+    validation = frame.iloc[train_end:validation_end].copy()
+    test = frame.iloc[validation_end:].copy()
+    if min(len(train), len(validation), len(test)) == 0:
+        raise ValueError("Not enough complete rows for a 60/20/20 split")
     return train, validation, test
 
 
-def fit_predict(model_name, config, train, evaluation):
+def fit_predict(model_name: str, config: tuple, train: pd.DataFrame, evaluation: pd.DataFrame):
     lookback, feature_set, alpha = config
     columns = feature_columns(lookback, feature_set)
     model = make_model(model_name, alpha)
@@ -79,19 +92,107 @@ def fit_predict(model_name, config, train, evaluation):
     return model.predict(evaluation[columns])
 
 
-def select_on_validation(model_name, train, validation):
+def select_on_validation(model_name: str, train: pd.DataFrame, validation: pd.DataFrame):
+    """Choose feature/model settings using validation MAE only."""
     candidates = []
     alphas = [1.0, 10.0] if model_name == "Ridge Regression" else [1.0]
     for lookback in (1, 2):
         for feature_set in ("wheat_only", "wheat_plus_corn"):
             for alpha in alphas:
                 config = (lookback, feature_set, alpha)
-                prediction = fit_predict(model_name, config, train, validation)
+                pred = fit_predict(model_name, config, train, validation)
                 candidates.append({
                     "config": config,
-                    "validation_MAE": mae(validation["actual_next_wheat"], prediction),
+                    "validation_MAE": mae(validation["actual_next_wheat"], pred),
+                    "validation_RMSE": rmse(validation["actual_next_wheat"], pred),
                 })
-    return min(candidates, key=lambda item: item["validation_MAE"])
+    return min(candidates, key=lambda row: row["validation_MAE"])
+
+
+def date_range(part: pd.DataFrame) -> dict:
+    return {
+        "first_origin": str(part["origin_date"].iloc[0]),
+        "last_origin": str(part["origin_date"].iloc[-1]),
+        "first_target": str(part["target_date"].iloc[0]),
+        "last_target": str(part["target_date"].iloc[-1]),
+    }
+
+
+def evaluate_strategy(frame: pd.DataFrame, strategy_name: str, split_fn):
+    train, validation, test = split_fn(frame)
+    train_validation = pd.concat([train, validation], ignore_index=True)
+
+    rows = []
+    prediction_frames = []
+    selected = {}
+
+    # Persistence baseline: next cash bid equals the latest observed cash bid.
+    persistence_validation = validation["wheat_lag_0"].to_numpy()
+    persistence = test["wheat_lag_0"].to_numpy()
+    rows.append({
+        "strategy": strategy_name,
+        "model": "Persistence",
+        "train_n": len(train), "validation_n": len(validation), "test_n": len(test),
+        "validation_MAE": mae(validation["actual_next_wheat"], persistence_validation),
+        "validation_RMSE": rmse(validation["actual_next_wheat"], persistence_validation),
+        "test_MAE": mae(test["actual_next_wheat"], persistence),
+        "test_RMSE": rmse(test["actual_next_wheat"], persistence),
+        "selected_config": "latest observed wheat cash bid",
+    })
+    prediction_frames.append(pd.DataFrame({
+        "strategy": strategy_name,
+        "model": "Persistence",
+        "origin_date": test.origin_date.to_numpy(),
+        "target_date": test.target_date.to_numpy(),
+        "actual": test.actual_next_wheat.to_numpy(),
+        "prediction": persistence,
+    }))
+
+    for model_name in ("Ridge Regression", "Random Forest"):
+        choice = select_on_validation(model_name, train, validation)
+        config = choice["config"]
+        selected[model_name] = {
+            "lookback": config[0],
+            "feature_set": config[1],
+            "alpha": config[2] if model_name == "Ridge Regression" else None,
+            "validation_MAE": choice["validation_MAE"],
+            "validation_RMSE": choice["validation_RMSE"],
+        }
+        # Refit using train + validation after settings have been selected.
+        prediction = fit_predict(model_name, config, train_validation, test)
+        rows.append({
+            "strategy": strategy_name,
+            "model": model_name,
+            "train_n": len(train), "validation_n": len(validation), "test_n": len(test),
+            "validation_MAE": choice["validation_MAE"],
+            "validation_RMSE": choice["validation_RMSE"],
+            "test_MAE": mae(test["actual_next_wheat"], prediction),
+            "test_RMSE": rmse(test["actual_next_wheat"], prediction),
+            "selected_config": json.dumps(selected[model_name], ensure_ascii=False),
+        })
+        prediction_frames.append(pd.DataFrame({
+            "strategy": strategy_name,
+            "model": model_name,
+            "origin_date": test.origin_date.to_numpy(),
+            "target_date": test.target_date.to_numpy(),
+            "actual": test.actual_next_wheat.to_numpy(),
+            "prediction": prediction,
+        }))
+
+    metrics = pd.DataFrame(rows)
+    predictions = pd.concat(prediction_frames, ignore_index=True)
+    predictions["error"] = predictions["prediction"] - predictions["actual"]
+    predictions["absolute_error"] = predictions["error"].abs()
+    summary = {
+        "strategy": strategy_name,
+        "split_sizes": {"train": len(train), "validation": len(validation), "test": len(test)},
+        "train_dates": date_range(train),
+        "validation_dates": date_range(validation),
+        "test_dates": date_range(test),
+        "selected_on_validation": selected,
+        "metrics": rows,
+    }
+    return metrics, predictions, summary
 
 
 def main() -> None:
@@ -100,103 +201,66 @@ def main() -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
     frame = prepare_dataset("combined")
+    if len(frame) < 30:
+        raise ValueError(
+            f"Only {len(frame)} complete rows. The revised 60/20/20 experiment "
+            "requires at least 30 rows for a minimally useful split."
+        )
     frame.to_csv(OUTPUT_DIR / "main_combined_supervised.csv", index=False)
-    train, validation, test = split_approved(frame)
-    train_validation = pd.concat([train, validation], ignore_index=True)
 
-    metrics = []
-    prediction_frames = []
-    selected = {}
+    old = evaluate_strategy(frame, "initial_10_train_3_validation", split_initial_10_3)
+    revised = evaluate_strategy(frame, "revised_chronological_60_20_20", split_chronological_60_20_20)
 
-    # Persistence is the required baseline: tomorrow equals the latest
-    # observed origin-date cash bid.
-    pred = test["wheat_lag_0"].to_numpy()
-    prediction_frames.append(pd.DataFrame({
-        "model": "Persistence", "origin_date": test.origin_date,
-        "target_date": test.target_date,
-        "actual": test.actual_next_wheat, "prediction": pred,
-    }))
-    metrics.append({
-        "model": "Persistence", "test_n": len(test),
-        "test_MAE": mae(test.actual_next_wheat, pred),
-        "test_RMSE": rmse(test.actual_next_wheat, pred),
-        "selected_config": "latest observed wheat cash bid",
-    })
+    comparison = pd.concat([old[0], revised[0]], ignore_index=True)
+    comparison.to_csv(OUTPUT_DIR / "validation_strategy_comparison.csv", index=False)
+    predictions = pd.concat([old[1], revised[1]], ignore_index=True)
+    predictions.to_csv(OUTPUT_DIR / "validation_strategy_predictions.csv", index=False)
 
-    for name in ("Ridge Regression", "Random Forest"):
-        choice = select_on_validation(name, train, validation)
-        config = choice["config"]
-        selected[name] = {
-            "lookback": config[0], "feature_set": config[1],
-            "alpha": config[2] if name == "Ridge Regression" else None,
-            "validation_MAE": choice["validation_MAE"],
-        }
-        prediction = fit_predict(name, config, train_validation, test)
-        prediction_frames.append(pd.DataFrame({
-            "model": name, "origin_date": test.origin_date,
-            "target_date": test.target_date,
-            "actual": test.actual_next_wheat, "prediction": prediction,
-        }))
-        metrics.append({
-            "model": name, "test_n": len(test),
-            "test_MAE": mae(test.actual_next_wheat, prediction),
-            "test_RMSE": rmse(test.actual_next_wheat, prediction),
-            "selected_config": json.dumps(selected[name], ensure_ascii=False),
-        })
-
-    predictions = pd.concat(prediction_frames, ignore_index=True)
-    predictions["error"] = predictions.prediction - predictions.actual
-    predictions["absolute_error"] = predictions.error.abs()
-    metrics_frame = pd.DataFrame(metrics)
-    metrics_frame.to_csv(OUTPUT_DIR / "main_combined_model_metrics.csv", index=False)
-    predictions.to_csv(OUTPUT_DIR / "main_combined_test_predictions.csv", index=False)
-
-    # Predefined sensitivity analyses. These are reported, not used to select
-    # the preferred model after seeing the test set.
-    checks = [
-        ("lookback_1_vs_2", (1, "wheat_only", 1.0), (2, "wheat_only", 1.0)),
-        ("wheat_only_vs_wheat_plus_corn", (2, "wheat_only", 1.0), (2, "wheat_plus_corn", 1.0)),
-        ("ridge_alpha_1_vs_10", (2, "wheat_only", 1.0), (2, "wheat_only", 10.0)),
-    ]
-    robustness = []
-    for check, cfg_a, cfg_b in checks:
-        for cfg in (cfg_a, cfg_b):
-            p = fit_predict("Ridge Regression", cfg, train_validation, test)
-            robustness.append({
-                "check": check, "configuration": str(cfg),
-                "test_n": len(test),
-                "test_MAE": mae(test.actual_next_wheat, p),
-                "test_RMSE": rmse(test.actual_next_wheat, p),
-            })
-    pd.DataFrame(robustness).to_csv(
-        OUTPUT_DIR / "main_combined_robustness.csv", index=False
-    )
+    # The assessed primary model comparison is the revised, teacher-approved split.
+    final_metrics = revised[0].copy()
+    final_metrics.to_csv(OUTPUT_DIR / "main_combined_model_metrics.csv", index=False)
+    final_predictions = revised[1].copy()
+    final_predictions.to_csv(OUTPUT_DIR / "main_combined_test_predictions.csv", index=False)
 
     summary = {
         "dataset": "combined historical archive + post-approval primary collection",
         "merge_rule": "primary observation wins on exact series/date overlap; historical fills only absent exact keys",
-        "imputation": "none; missing features/targets are not synthesized",
-        "rows": len(frame),
-        "train_rows": len(train), "validation_rows": len(validation),
-        "test_rows": len(test),
-        "train_origin_dates": [train.origin_date.iloc[0], train.origin_date.iloc[-1]],
-        "validation_origin_dates": [validation.origin_date.iloc[0], validation.origin_date.iloc[-1]],
-        "test_origin_dates": [test.origin_date.iloc[0], test.origin_date.iloc[-1]],
-        "selected_on_validation": selected,
-        "test_metrics": metrics,
-        "warning": "Retrospective metrics do not prove that every historical predictor was available at a live forecast timestamp. Preserve publication/retrieval timestamps and discuss this limitation.",
+        "missing_data_policy": "No statistical imputation. A missing exact-date feature or target is not fabricated; incomplete supervised rows are excluded.",
+        "total_complete_rows": len(frame),
+        "initial_strategy": old[2],
+        "revised_strategy": revised[2],
+        "primary_assessed_strategy": "revised_chronological_60_20_20",
+        "methodological_note": (
+            "The initial 10/3 split was retained and rerun for transparent comparison. "
+            "The teacher subsequently approved chronological 60/20/20. Metrics across "
+            "the two strategies are not a controlled like-for-like comparison because "
+            "their training, validation, and test sizes and date windows differ. The "
+            "revised split is used as the assessed main result because it provides a "
+            "larger chronological training and validation sample, not because its "
+            "test result was selected after inspection."
+        ),
+        "test_leakage_control": (
+            "Feature/configuration selection uses validation only. Test data is used "
+            "once for final evaluation and is not used to select settings."
+        ),
+        "retrospective_availability_warning": (
+            "Historical archive values were retrieved retrospectively. Their original "
+            "publication-time availability at a live forecast cutoff is not proven by "
+            "the archive import timestamp; this limitation must be disclosed."
+        ),
     }
     (OUTPUT_DIR / "main_combined_summary.json").write_text(
         json.dumps(summary, indent=2, ensure_ascii=False), encoding="utf-8"
     )
 
-    print("MAIN ASSESSED EXPERIMENT — COMBINED DATA")
+    print("MAIN EXPERIMENT — VALIDATION STRATEGY COMPARISON")
     print(f"Complete supervised rows: {len(frame)}")
-    print(f"Chronological split: train={len(train)}, validation={len(validation)}, test={len(test)}")
-    print("\nTEST METRICS")
-    print(metrics_frame.to_string(index=False))
-    print("\nSelected on validation only:")
-    print(json.dumps(selected, indent=2, ensure_ascii=False))
+    print("\nCOMPARISON METRICS")
+    print(comparison.to_string(index=False))
+    print("\nINITIAL split date windows:")
+    print(json.dumps(old[2], indent=2, ensure_ascii=False))
+    print("\nREVISED 60/20/20 split date windows:")
+    print(json.dumps(revised[2], indent=2, ensure_ascii=False))
     print(f"\nOutputs: {OUTPUT_DIR}")
 
 
