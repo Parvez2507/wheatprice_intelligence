@@ -5,6 +5,7 @@ __pycache__/
 venv/
 .env
 *.sqlite
+!data/wheatprice.sqlite
 *.sqlite3
 *.db
 *.tmp

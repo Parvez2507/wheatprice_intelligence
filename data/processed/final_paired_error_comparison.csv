@@ -1,0 +1,3 @@
+model,paired_n,mean_absolute_error_difference_vs_persistence,bootstrap_95pct_CI_lower,bootstrap_95pct_CI_upper,dates_model_better,dates_model_worse,dates_equal,interpretation
+Random Forest,46,0.03238175425132174,0.013781804663517118,0.05197977221982525,17,29,0,negative favours model; positive favours Persistence
+Ridge Regression,46,0.005522338817115718,-0.00033129053014644213,0.011208668322540768,17,29,0,negative favours model; positive favours Persistence

@@ -1,1 +1,18 @@
-run_id,assessed_or_feasibility,started_at,report_date,source,retrieved_at,status,notes\n
+run_id,started_at,finished_at,status,notes
+1,2026-11-12T21:51:17.125952+05:00,2026-11-12T21:51:17.143753+05:00,success,Both approved USDA series processed
+2,2026-11-12T21:54:52.270280+05:00,2026-11-12T21:54:52.279926+05:00,success,Both approved USDA series processed
+3,2026-11-13T05:56:31.745045+05:00,2026-11-13T05:56:31.751845+05:00,success,"INSERTED: wheat = 7.3225 USD/bushel (2026-11-12), PDF version: original | INSERTED: corn = 4.1313 USD/bushel (2026-11-12), PDF version: original"
+4,2026-11-14T03:30:08.598932+05:00,2026-11-14T03:30:08.611112+05:00,success,"INSERTED: wheat = 7.2375 USD/bushel (2026-11-13), PDF version: original | INSERTED: corn = 4.1913 USD/bushel (2026-11-13), PDF version: original"
+5,2026-11-17T05:41:17.040345+05:00,2026-11-17T05:41:17.052286+05:00,success,"INSERTED: wheat = 7.1400 USD/bushel (2026-11-16), PDF version: original | INSERTED: corn = 4.2200 USD/bushel (2026-11-16), PDF version: original"
+6,2026-11-18T08:13:26.448787+05:00,2026-11-18T08:13:26.460672+05:00,success,"INSERTED: wheat = 7.2800 USD/bushel (2026-11-17), PDF version: original | INSERTED: corn = 4.2150 USD/bushel (2026-11-17), PDF version: original"
+7,2026-11-19T05:43:51.544185+05:00,2026-11-19T05:43:51.557449+05:00,success,"INSERTED: wheat = 7.0425 USD/bushel (2026-11-18), PDF version: original | INSERTED: corn = 4.1025 USD/bushel (2026-11-18), PDF version: original"
+8,2026-11-20T05:42:06.483631+05:00,2026-11-20T05:42:06.495559+05:00,success,"INSERTED: wheat = 7.1775 USD/bushel (2026-11-19), PDF version: original | INSERTED: corn = 4.1375 USD/bushel (2026-11-19), PDF version: original"
+9,2026-11-21T01:22:19.922496+05:00,2026-11-21T01:22:19.933836+05:00,success,"INSERTED: wheat = 7.1650 USD/bushel (2026-11-20), PDF version: original | INSERTED: corn = 4.1013 USD/bushel (2026-11-20), PDF version: original"
+10,2026-11-24T05:52:50.777462+05:00,2026-11-24T05:52:50.789011+05:00,success,"INSERTED: wheat = 7.1325 USD/bushel (2026-11-23), PDF version: original | INSERTED: corn = 4.1013 USD/bushel (2026-11-23), PDF version: original"
+11,2026-11-25T06:02:28.241192+05:00,2026-11-25T06:02:28.255139+05:00,success,"INSERTED: wheat = 7.0725 USD/bushel (2026-11-24), PDF version: original | INSERTED: corn = 4.0988 USD/bushel (2026-11-24), PDF version: original"
+12,2026-11-26T05:52:10.848880+05:00,2026-11-26T05:52:10.861152+05:00,success,"INSERTED: wheat = 7.0550 USD/bushel (2026-11-25), PDF version: original | INSERTED: corn = 4.1588 USD/bushel (2026-11-25), PDF version: original"
+13,2026-11-27T05:53:27.792328+05:00,2026-11-27T05:53:27.799642+05:00,success,"ALREADY EXISTS; NO DUPLICATES: wheat = 7.0550 USD/bushel (2026-11-25), PDF version: original | ALREADY EXISTS; NO DUPLICATES: corn = 4.1588 USD/bushel (2026-11-25), PDF version: original"
+14,2026-11-28T10:48:50.905282+05:00,2026-11-28T10:48:50.917525+05:00,success,"ALREADY EXISTS; NO DUPLICATES: wheat = 7.0550 USD/bushel (2026-11-25), PDF version: original | INSERTED: corn = 4.2175 USD/bushel (2026-11-27), PDF version: original"
+15,2026-12-01T06:17:36.706287+05:00,2026-12-01T06:17:36.718899+05:00,success,"INSERTED: wheat = 7.0175 USD/bushel (2026-11-30), PDF version: original | INSERTED: corn = 4.2022 USD/bushel (2026-11-30), PDF version: original"
+16,2026-12-08T11:44:19.424551+05:00,2026-12-08T11:44:19.436909+05:00,success,"INSERTED: wheat = 7.1100 USD/bushel (2026-12-07), PDF version: original | INSERTED: corn = 4.3213 USD/bushel (2026-12-07), PDF version: original"
+17,2026-12-09T10:00:36.143528+05:00,2026-12-09T10:00:36.156558+05:00,success,"INSERTED: wheat = 7.1050 USD/bushel (2026-12-08), PDF version: original | INSERTED: corn = 4.2713 USD/bushel (2026-12-08), PDF version: original"

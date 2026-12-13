@@ -1,0 +1,6 @@
+feature_scenario,model,train_n,validation_n,test_n,validation_MAE,validation_RMSE,test_MAE,test_RMSE,selected_features,alpha
+shared_persistence_baseline,Persistence,136,46,46,0.13173913043478286,0.16178185796070416,0.07380434782608693,0.08987763420581776,latest observed wheat cash bid,
+baseline_without_kcbt,Ridge Regression,136,46,46,0.1299457250763363,0.1647644088589591,0.07932668664320265,0.09420540558076203,"wheat_lag_0, wheat_lag_1",1.0
+baseline_without_kcbt,Random Forest,136,46,46,0.3602987605012348,0.48802277130175353,0.10618610207740886,0.1321282126296004,wheat_lag_0,
+baseline_plus_kcbt,Ridge Regression,136,46,46,0.12651521288456155,0.16338801596472138,0.10408736874998134,0.12478612912312147,"wheat_lag_0, wheat_lag_1, kcbt_nearby_settle_usd_per_bushel",10.0
+baseline_plus_kcbt,Random Forest,136,46,46,0.3597308161759947,0.4929628607931619,0.12195621512353169,0.1488134885357559,"wheat_lag_0, kcbt_nearby_settle_usd_per_bushel",

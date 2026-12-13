@@ -1,0 +1,24 @@
+WHEATPRICE INTELLIGENCE — FINAL READ-ONLY AUDIT
+==========================================================
+Main complete supervised rows: 228
+Chronological 60/20/20 expected sizes: {'train': 136, 'validation': 46, 'test': 46}
+Duplicate origin dates: 0
+Nulls in required supervised fields: {'origin_date': 0, 'target_date': 0, 'wheat_lag_0': 0, 'actual_next_wheat': 0}
+Origin window: 2025-11-12 .. 2026-11-24
+Main test prediction counts by model: {'Persistence': 46, 'Random Forest': 46, 'Ridge Regression': 46}
+Main Persistence: recomputed test MAE=0.073804, RMSE=0.089878
+Main Random Forest: recomputed test MAE=0.106186, RMSE=0.132128
+Main Ridge Regression: recomputed test MAE=0.079327, RMSE=0.094205
+KCBT paired rows: 228; missing nearby settlements inside paired file: 0
+Main-vs-KCBT paired date sets identical: True
+KCBT test prediction counts: {('baseline_plus_kcbt', 'Random Forest'): 46, ('baseline_plus_kcbt', 'Ridge Regression'): 46, ('baseline_without_kcbt', 'Random Forest'): 46, ('baseline_without_kcbt', 'Ridge Regression'): 46, ('shared_persistence_baseline', 'Persistence'): 46}
+
+WARNINGS:
+- None
+
+ISSUES:
+- None
+
+AUDIT STATUS: PASS
+Note: this audit checks processed experiment outputs. It does not prove original publication-time availability of retrospectively imported PDFs.
+Note: 255 discovered PDFs / 247 imported reports is a report-level import count, not a supervised-row count.

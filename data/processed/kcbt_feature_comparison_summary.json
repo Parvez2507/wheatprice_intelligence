@@ -1,0 +1,95 @@
+{
+  "experiment": "Exploratory paired comparison: existing features vs existing features plus KCBT nearby settlement",
+  "dataset_rows_before_kcbt_join": 228,
+  "paired_complete_rows": 228,
+  "split_sizes": {
+    "train": 136,
+    "validation": 46,
+    "test": 46
+  },
+  "date_windows": {
+    "train": [
+      "2025-11-12",
+      "2026-06-30"
+    ],
+    "validation": [
+      "2026-07-07",
+      "2026-09-10"
+    ],
+    "test": [
+      "2026-09-11",
+      "2026-11-24"
+    ]
+  },
+  "same_rows_for_both_feature_scenarios": true,
+  "nearby_contract_definition": "contract_rank=1, first KCBT Wheat contract listed in the USDA report; contract month retained for audit",
+  "unit_conversion": "USDA cents/bushel divided by 100 to USD/bushel",
+  "availability_warning": "The archived report includes both cash bids and KCBT settlements, but retrospective archive retrieval does not prove the futures settlement was available before a live forecast cutoff on that date. Treat results as exploratory until publication-time availability is justified.",
+  "rollover_warning": "Nearby contract changes over time; contract month is retained and no back-adjustment is applied.",
+  "metrics": [
+    {
+      "feature_scenario": "shared_persistence_baseline",
+      "model": "Persistence",
+      "train_n": 136,
+      "validation_n": 46,
+      "test_n": 46,
+      "validation_MAE": 0.13173913043478286,
+      "validation_RMSE": 0.16178185796070416,
+      "test_MAE": 0.07380434782608693,
+      "test_RMSE": 0.08987763420581776,
+      "selected_features": "latest observed wheat cash bid"
+    },
+    {
+      "feature_scenario": "baseline_without_kcbt",
+      "model": "Ridge Regression",
+      "train_n": 136,
+      "validation_n": 46,
+      "test_n": 46,
+      "validation_MAE": 0.1299457250763363,
+      "validation_RMSE": 0.1647644088589591,
+      "test_MAE": 0.07932668664320265,
+      "test_RMSE": 0.09420540558076203,
+      "selected_features": "wheat_lag_0, wheat_lag_1",
+      "alpha": 1.0
+    },
+    {
+      "feature_scenario": "baseline_without_kcbt",
+      "model": "Random Forest",
+      "train_n": 136,
+      "validation_n": 46,
+      "test_n": 46,
+      "validation_MAE": 0.3602987605012348,
+      "validation_RMSE": 0.48802277130175353,
+      "test_MAE": 0.10618610207740886,
+      "test_RMSE": 0.1321282126296004,
+      "selected_features": "wheat_lag_0",
+      "alpha": null
+    },
+    {
+      "feature_scenario": "baseline_plus_kcbt",
+      "model": "Ridge Regression",
+      "train_n": 136,
+      "validation_n": 46,
+      "test_n": 46,
+      "validation_MAE": 0.12651521288456155,
+      "validation_RMSE": 0.16338801596472138,
+      "test_MAE": 0.10408736874998134,
+      "test_RMSE": 0.12478612912312147,
+      "selected_features": "wheat_lag_0, wheat_lag_1, kcbt_nearby_settle_usd_per_bushel",
+      "alpha": 10.0
+    },
+    {
+      "feature_scenario": "baseline_plus_kcbt",
+      "model": "Random Forest",
+      "train_n": 136,
+      "validation_n": 46,
+      "test_n": 46,
+      "validation_MAE": 0.3597308161759947,
+      "validation_RMSE": 0.4929628607931619,
+      "test_MAE": 0.12195621512353169,
+      "test_RMSE": 0.1488134885357559,
+      "selected_features": "wheat_lag_0, kcbt_nearby_settle_usd_per_bushel",
+      "alpha": null
+    }
+  ]
+}

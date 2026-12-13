@@ -1,0 +1,77 @@
+{
+  "dataset_rows": 228,
+  "split_sizes": {
+    "train": 136,
+    "validation": 46,
+    "test": 46
+  },
+  "date_windows": {
+    "train": [
+      "2025-11-12",
+      "2026-06-30"
+    ],
+    "validation": [
+      "2026-07-07",
+      "2026-09-10"
+    ],
+    "test": [
+      "2026-09-11",
+      "2026-11-24"
+    ]
+  },
+  "calendar_gap_days_test_distribution": {
+    "1": 36,
+    "3": 10
+  },
+  "dataset_attrition": {
+    "candidate_origins": 262,
+    "target_gap_over_limit": 2,
+    "missing_origin_wheat": 12,
+    "missing_origin_corn": 5,
+    "missing_target_wheat": 10,
+    "no_prior_wheat": 0,
+    "prior_wheat_gap_over_limit": 5,
+    "retained": 228
+  },
+  "wheat_corn_association": {
+    "matched_price_dates": 247,
+    "valid_consecutive_return_pairs": 231,
+    "continuous_segment_count": 15,
+    "continuous_segment_sizes": [
+      80,
+      39,
+      27,
+      18,
+      16,
+      11,
+      9,
+      7,
+      7,
+      5,
+      5,
+      3,
+      2,
+      1,
+      1
+    ],
+    "hac_segment_n": 80,
+    "hac_maxlags": 2,
+    "pearson_r": 0.5538610055617027,
+    "pearson_p_value": 5.688874373367849e-20,
+    "hac_slope_wheat_pct_per_1pct_corn": 0.6790143748859755,
+    "hac_slope_p_value": 3.064392713505803e-11,
+    "hac_slope_ci_95_lower": 0.47868997322347917,
+    "hac_slope_ci_95_upper": 0.8793387765484718,
+    "hac_r_squared": 0.3016311235431274,
+    "inference_note": "Exploratory association only; not evidence of causality.",
+    "hac_segment_start": "2026-03-04",
+    "hac_segment_end": "2026-07-01"
+  },
+  "limitations": [
+    "Subgroup results are descriptive and based on only 46 held-out observations.",
+    "Calendar gaps of more than one day can reflect weekends or holidays, not necessarily missing reports.",
+    "The wheat-corn relationship is observational and does not establish causality.",
+    "Retrospective historical PDF retrieval timestamps do not prove original publication-time availability.",
+    "Ridge sensitivity alternatives are evaluated on the held-out test set only as pre-specified diagnostics; the validation-selected baseline remains the primary Ridge configuration."
+  ]
+}
